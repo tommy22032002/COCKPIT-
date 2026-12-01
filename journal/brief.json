@@ -1,144 +1,128 @@
 {
  "v": 1,
- "date": "2026-11-30",
- "at": "2026-11-30T08:05:00+01:00",
- "title": "Tokyo franchit les 60 000 points, la tech mène le rebond avant une semaine clé",
+ "date": "2026-12-01",
+ "at": "2026-12-01T07:43:31+01:00",
+ "title": "La tech américaine rebondit, Tokyo reste au-dessus des 60 000 points",
  "mood": "optimiste mais prudent",
  "summary": [
-  "Wall Street a terminé vendredi sa demi-séance d'après-Thanksgiving en nette hausse : +1,6 % pour le S&P 500 et +2,3 % pour le Nasdaq, porté par le retour des acheteurs sur les valeurs de l'intelligence artificielle (Broadcom +3,8 %, Amazon +4 % grâce au Black Friday). Sur la semaine, le S&P 500 a repris environ 5,6 %, après être tombé la semaine précédente à plus de 10 % sous son record d'octobre. En Europe, le CAC 40 (+0,6 % vendredi) a regagné près de 3 % sur la semaine et le Stoxx 600 a pris +1,1 %.",
-  "Ce matin, l'Asie prolonge le mouvement : le Nikkei japonais gagne environ +2,3 % et repasse au-dessus des 60 000 points, la Corée et Taïwan s'envolent grâce aux semi-conducteurs, tandis que Hong Kong et Shanghai sont presque stables. Les contrats à terme sur Wall Street montent aussi. Le pétrole Brent reste autour de 91-92 dollars : l'Opep+ s'est réunie dimanche sans annoncer ses objectifs de production pour 2027, sur fond de guerre avec l'Iran.",
-  "Le contexte reste tendu côté taux : l'inflation s'est accélérée, les marchés s'attendent presque unanimement à une hausse des taux de la Fed le 9 décembre, et le taux américain à 10 ans est remonté vers 4,9 %. En France, le PIB a reculé de 0,2 % au troisième trimestre (récession technique), ce qui pèse un peu sur l'euro, retombé vers 1,09 dollar. L'indice de la peur (VIX) a toutefois nettement reculé, à près de 24."
+  "Wall Street a fini novembre sur une note positive lundi soir : le S&P 500 gagne +0,6 % et le Nasdaq +1,4 %, portés par le rebond d'Alphabet et des valeurs liées à l'intelligence artificielle. Ce sursaut ne gomme pas un mois de novembre agité pour la tech, marqué par de fortes secousses sur les géants de l'IA. L'indice de la peur (VIX) recule nettement, autour de 22, signe d'un retour progressif du calme.",
+  "En Europe, la séance a été sans relief : le CAC 40 termine quasi stable à 8 150 points (−0,1 %), le luxe pesant sur la cote, et le Stoxx 600 fait du surplace. Le CAC 40 boucle tout de même novembre en hausse d'environ 2,3 %. Ce matin à Tokyo, le Nikkei prolonge sa progression (+0,5 %) et se maintient au-dessus des 60 000 points ; les marchés émergents ont aussi rebondi lundi (+2,9 % pour l'ETF EEM).",
+  "Côté matières premières, le pétrole (Brent) recule nettement, autour de 90 $, l'OPEP+ ayant repoussé ses décisions de production et les exportations du Golfe se poursuivant. L'euro s'effrite légèrement face au dollar (1,09). Aujourd'hui, toute l'attention va à l'inflation de la zone euro (attendue autour de 3,8 %), puis cette semaine à l'emploi américain avant la réunion de la Fed du 9 décembre, où une hausse de taux est largement anticipée."
  ],
- "forYou": "Après un mois de novembre agité par la tech, la semaine passée a effacé une bonne partie des baisses : c'est un bon rappel qu'investir chaque mois permet d'acheter aussi bien dans les creux que dans les rebonds, sans avoir à deviner le bon moment. Les prochains jours (emploi américain vendredi, Fed le 9 décembre) peuvent encore faire bouger vos ETF Nasdaq-100 et Monde dans les deux sens ; pour une stratégie mensuelle sur le long terme, rien ne change.",
+ "forYou": "Le rebond de la tech profite surtout aux ETF Nasdaq-100 et Monde, après un mois de novembre chahuté : c'est exactement le genre de va-et-vient que l'investissement mensuel (DCA) permet de lisser. Les banques centrales qui montent leurs taux pour freiner l'inflation peuvent provoquer encore quelques secousses d'ici mi-décembre ; rien qui change une stratégie de long terme, il suffit de garder le cap sur ses versements réguliers.",
  "zones": {
-  "monde": "Les Bourses mondiales rebondissent, emmenées par les valeurs technologiques qui reprennent des couleurs après leur trou d'air de novembre. La guerre avec l'Iran maintient toutefois le pétrole et l'inflation sous surveillance.",
-  "us": "Meilleure semaine depuis longtemps pour Wall Street (+5,6 % pour le S&P 500). Tous les regards se tournent vers le rapport sur l'emploi de vendredi et l'audition de Jensen Huang (Nvidia) au Sénat jeudi, avant une Fed qui devrait relever ses taux.",
-  "europe": "Le CAC 40 a regagné près de 3 % sur la semaine et retrouve les 8 150 points. L'inflation de la zone euro, publiée mardi, dira si la BCE devra encore monter ses taux le 17 décembre ; la France, elle, est entrée en récession technique.",
-  "japon": "Le Nikkei repasse les 60 000 points ce matin grâce aux valeurs liées à l'IA. Le gouverneur de la Banque du Japon, Kazuo Ueda, laisse la porte ouverte à une hausse de taux dès la réunion des 17-18 décembre, ce qui peut renforcer le yen.",
-  "emergents": "Les émergents ont vécu leur meilleure semaine depuis juin (+3 % pour l'ETF EEM vendredi), portés par la Corée et Taïwan. Les fonds actions émergentes attirent à nouveau des capitaux importants."
+  "monde": "Les marchés mondiaux reprennent des couleurs grâce au rebond de la tech, mais restent suspendus aux décisions des banques centrales qui luttent contre l'inflation.",
+  "us": "Le S&P 500 (+0,6 %) et le Nasdaq (+1,4 %) terminent novembre dans le vert sur la dernière séance, portés par Alphabet et l'IA ; l'emploi (vendredi) et la Fed (9 décembre) sont les prochains rendez-vous.",
+  "europe": "Séance plate à Paris (CAC 40 −0,1 %) et pour le Stoxx 600 ; l'inflation de la zone euro publiée ce matin dira si la BCE doit encore durcir le ton avant sa réunion du 17 décembre.",
+  "japon": "Le Nikkei gagne +0,5 % ce matin et reste au-dessus de 60 000 points, tiré par les semi-conducteurs, malgré la perspective d'une hausse de taux de la Banque du Japon en décembre.",
+  "emergents": "Net rebond lundi (+2,9 % pour l'ETF EEM) après un mois de novembre pénalisé par les craintes sur l'IA ; la roupie indonésienne reste sous pression."
  },
  "markets": [
   {
    "k": "^FCHI",
    "n": "CAC 40",
-   "v": 8156.09,
-   "ch": 0.00584
+   "v": 8150.11,
+   "ch": -0.00073
   },
   {
    "k": "^STOXX",
    "n": "Stoxx 600",
-   "v": 643.85,
-   "ch": 0.01079
+   "v": 643.92,
+   "ch": 0.00011
   },
   {
    "k": "^GSPC",
    "n": "S&P 500",
-   "v": 7297.49,
-   "ch": 0.01597
+   "v": 7344.73,
+   "ch": 0.00647
   },
   {
    "k": "^IXIC",
    "n": "Nasdaq",
-   "v": 24129.5,
-   "ch": 0.02305
+   "v": 24479.21,
+   "ch": 0.01449
   },
   {
    "k": "^N225",
    "n": "Nikkei 225",
-   "v": 60040.63,
-   "ch": 0.02265
+   "v": 60353.83,
+   "ch": 0.00471
   },
   {
    "k": "EEM",
    "n": "Émergents (EEM)",
-   "v": 58.1,
-   "ch": 0.03014
+   "v": 59.76,
+   "ch": 0.02857
   },
   {
    "k": "EURUSD=X",
    "n": "Euro / dollar",
-   "v": 1.0917,
-   "ch": -0.00502
+   "v": 1.0896,
+   "ch": -0.00341
   },
   {
    "k": "^TNX",
    "n": "Taux US à 10 ans",
-   "v": 4.936,
-   "ch": 0.01815
+   "v": 4.923,
+   "ch": -0.00263
   },
   {
    "k": "^VIX",
    "n": "Indice de la peur (VIX)",
-   "v": 23.81,
-   "ch": -0.11157
+   "v": 21.96,
+   "ch": -0.0777
   },
   {
    "k": "GC=F",
    "n": "Or",
-   "v": 3685.6,
-   "ch": 0.01264
+   "v": 3662.3,
+   "ch": -0.00095
   },
   {
    "k": "BZ=F",
    "n": "Pétrole (Brent)",
-   "v": 92.14,
-   "ch": -0.03458
+   "v": 90.05,
+   "ch": -0.05865
   },
   {
    "k": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 55027.96,
-   "ch": 0.01541
+   "v": 55263.21,
+   "ch": 0.00765
   }
  ],
  "agenda": [
   {
    "d": "2026-12-01",
-   "h": "matin",
-   "t": "Inflation de la zone euro (estimation rapide de novembre)",
+   "h": "11:00",
+   "t": "Inflation de la zone euro (estimation de novembre)",
    "z": "europe",
-   "level": 2,
-   "impact": "Attendue autour de 4 % sur un an. Un chiffre plus élevé renforcerait l'idée d'une nouvelle hausse des taux de la BCE le 17 décembre, ce qui peut peser sur le Stoxx 600."
+   "level": 3,
+   "impact": "Attendue autour de 3,8 % : un chiffre plus élevé renforcerait l'idée d'une hausse de taux de la BCE le 17 décembre, ce qui peut peser sur l'ETF Stoxx 600."
   },
   {
    "d": "2026-12-01",
    "h": "16:00",
-   "t": "Indice ISM manufacturier américain",
-   "z": "us",
-   "level": 1,
-   "impact": "Un thermomètre de l'industrie américaine (attendu vers 55, au-dessus de 50 = croissance). Il donne le ton de la conjoncture avant le chiffre de l'emploi."
-  },
-  {
-   "d": "2026-12-02",
-   "h": "14:15",
-   "t": "Emploi privé américain (ADP)",
-   "z": "us",
-   "level": 1,
-   "impact": "Un avant-goût du rapport officiel de vendredi : environ 80 000 créations d'emplois attendues."
-  },
-  {
-   "d": "2026-12-02",
-   "h": "soir (après la clôture US)",
-   "t": "Résultats de Salesforce et Marvell",
+   "t": "Indice ISM manufacturier (États-Unis)",
    "z": "us",
    "level": 2,
-   "impact": "Deux grands noms du logiciel et des puces : leurs chiffres diront si la demande liée à l'IA tient, ce qui compte pour le Nasdaq-100. Horaire exact à confirmer."
+   "impact": "Donne la température de l'industrie américaine ; un chiffre solide conforte l'économie mais aussi les hausses de taux de la Fed."
   },
   {
-   "d": "2026-12-03",
+   "d": "2026-12-01",
    "h": "à confirmer",
-   "t": "Audition de Jensen Huang (Nvidia) devant le Sénat américain",
+   "t": "Audition de Jensen Huang (Nvidia) au Congrès américain",
    "z": "us",
    "level": 2,
-   "impact": "Nvidia, très présente dans les ETF Monde et Nasdaq-100, a perdu plus d'un quart de sa valeur en novembre après sa crise de gouvernance. L'audition peut faire bouger toute la tech."
+   "impact": "Nvidia pèse lourd dans les ETF Nasdaq-100 et Monde : ses déclarations peuvent faire bouger toute la tech. Horaire à confirmer."
   },
   {
    "d": "2026-12-03",
    "h": "16:00",
-   "t": "Indice ISM des services américain",
+   "t": "Indice ISM des services (États-Unis)",
    "z": "us",
    "level": 1,
-   "impact": "Les services pèsent la majorité de l'économie américaine ; attendu vers 54,6."
+   "impact": "Les services sont le cœur de l'économie américaine et de l'inflation. Date à confirmer."
   },
   {
    "d": "2026-12-04",
@@ -146,138 +130,108 @@
    "t": "Rapport sur l'emploi américain (novembre)",
    "z": "us",
    "level": 3,
-   "impact": "Le chiffre-clé de la semaine (environ 90 000 créations attendues, chômage à 4,1 %). Un marché du travail trop solide pourrait pousser la Fed à monter ses taux plus fort."
+   "impact": "Le grand chiffre du mois avant la Fed : un marché de l'emploi trop solide pourrait pousser les taux et secouer les actions américaines."
   },
   {
    "d": "2026-12-09",
    "h": "20:00",
-   "t": "Décision de taux de la Fed",
-   "z": "taux",
+   "t": "Décision de taux de la Fed (avec projections)",
+   "z": "us",
    "level": 3,
-   "impact": "Une hausse d'un quart de point est quasiment certaine selon les marchés ; c'est surtout le discours sur la suite qui fera réagir les actions et le dollar."
+   "impact": "Une hausse de 0,25 point est largement attendue ; le message sur 2027 comptera autant que la décision pour les ETF Monde et Nasdaq-100."
   }
  ],
  "headlines": [
   {
-   "t": "Marchés en Asie: la tech conforte les Bourses, le pétrole digère l'Opep",
-   "s": "Prix du baril",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUJBTTNXaVBjaktkZzdTUmpEOUIwdnRMVW8tRmZxc0w5aVNBQWdPYzMybFNiYlZtcU9NdXhZa3V2Z2hzWENLY2gzdVZRZi1DeDRBM3I1QVpsa1VqZFVRdHBuYmtvLVdfekw0WlZIZDRFSVZ1M2VzYnY2U1RPaTZjT25VU3E5eUJXMlVMRGR5eEFsTS1ERkJRTmRkdy0zYzRTaEMwUHI4X3hCQVBuajZ3R3A2NDRiRXRj?oc=5",
-   "z": "monde"
-  },
-  {
-   "t": "Les marchés mondiaux gagnent du terrain, portés par les valeurs technologiques",
-   "s": "Yahoo Finance France",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY1dobnRHTmJtMHhZcElBZHlmNkw0NURiVDdydlNXa09qdXg0M3BtV3c1X2Q1MTdVWHlkT3dWcVJEbFIyWUxZSEpNSVNOUHY0eUZ5a09rS1dHdnRyZGJidUVqUnVhcDloa1J2a0d5UEtMTXNnVkVTb3hZMExzOU9zakV1UVlJeHNmOTVHWlBRUERRYkpHdjc3SzJ4S0JvcTRJRXdoTEdFTQ?oc=5",
-   "z": "monde"
-  },
-  {
-   "t": "Chute du PER des actions liées à l'IA : Wall Street reste méfiant face à un possible « mirage »",
-   "s": "재경일보",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0UlZvUzNDMnAwVExjallLQ2Fla01ubEVGZklNVVhQRGM3Q3pXWDZlQTZ4cFlsY2MxZWpVNmZ0VmIyRjRRZFRncVZXTmVoeDJqNVVpS0plYk9HS2FmSDZudA?oc=5",
+   "t": "Wall Street clôture en hausse un mois de novembre mouvementé",
+   "s": "La Libre.be",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNWd2QjVDaExGUDZBdDVtSlc1THczcHJ2MUdZeEdZcVVjaG5BOTlyRy13TzBrWEZhUlJLWno2dVBGWmxGck5fS0tveVN2eWNQTlRxczRvUGhETGE5djFDUXlxWGFWcVBsTkJobTlDbHV5TTJhU0ZDYzlvNjVzb08ybmNZOHF3YVZQZW5GWmpFUWF6MUlQb3NwY0Ria3ZDY1JlY29RaEk4VmJXTWxlZS02VC1OU2RGYXlxM3BrY292emxpX0cyOEFuakE5c1dxb2FidWRtZkdwQnQ?oc=5",
    "z": "us"
   },
   {
-   "t": "Les futurs du S&P 500 montent de 0,57 % et le Bitcoin dépasse 60 000 $",
-   "s": "PortalCripto",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0V4czJIQkFZOEcwX08zSFc3OFNpNFhsUlg0MjJUS2ZnUlR3dlA4bk50UlFFSVRzblZzTU5QN1VJV3ZsRWk0eTRGNHZSV1V1QnIyUFV5WE91X3FqZ09vXzgyNi1uWk5MU1F0RE93LXZ1a1RXaXg5MFpHTEVMWWVfNlp4dlBaTjI2aW9zVFBMd3N4TDFhV0VfSnlfcUU4MHBD?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "Les actions asiatiques et le Nasdaq s'envolent, les investisseurs rachètent des actions d'IA",
-   "s": "IDNFinancials",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY1FGSGlyWXFYZmxabzA3VDlPbzE5dHVWT3RPS0F6R1JXME1KRTk2UWQxN3JQdEJKcUQyWU5MeXVqZFlwcXlBckVSdEEyQWNCRnF3WEJjUUQ2MmlsOEVYTkR3Z3VDM201czluZmlpcFVLbUxGdnk2clNtbHNVSWQ1NHdhbVZVYzBUSE9UTVdTTjdGdTlTTXlGRlRDMmhfamNsNEpBa240ZW1VbEJGTVhINkNGT0pXSThOU0Z6WTNha1d1REpGMkNkZlFid0lFZktyTFBsSQ?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "Comment l’introduction en Bourse d’Anthropic complique l’entrée d’OpenAI à Wall Street",
-   "s": "Le Figaro",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3RsVnBSajZzc2FneFZldVY1Ul9mWEJGQ0ZJRXFZT0tERUYyTjBPY1NsY2xsNWVicWVZQ1NvWUI5S09IalMtd2ZzbTVfZC00X0F6MC1oSzNsUEJ2MGNDc1M4Y2dhaG40TDZmcjU1ZTdBeFl0M091RWFnZkJ4R2FySEhwcjIyclIybXltdzZPbmhIc0cwWlNRZnFubUVDZl9wNG9nQ3p4V2tQSEo5NFozY1dOX2xHLUlaZjhzUlRHdk9lVjNoSi1oQlY0U3ZOcndJenZV?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de",
+   "t": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
    "s": "Boursorama",
-   "u": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOMlRyejRFeGJOSl9QemhDdkpsT3lLV0VEQTdlX0RxcmV5MlBSSGpZT2ltUHAyT0VkVE1wRjktb1J4eGNYekJkNTRvLURfR1JDdndJSUdfbEltempQekRlUld2U28wb0FUdWxmbmRheVhsbjRTREV3S1RGTFNrRzlkbmpsdXBIM1lDZUszZm0tenROSzJzdEZYNXBaczRZZ1NZdnVZT2hDek5sU2ZVVEZsa0RvTnFwZGhjNkJKZF9hb0VFb1J4dTI2N3ZJRWVjU2VrM1gtQ3RMNWNHMkZyeDdFeUV1YVQ1SUpHNkx1QlpCdDZybTNVd2FSaUlRd1BRV1NQLWxhYm8xdmtxQVl2dWZ4aHBHek9tcFRtcTRla1VlNHozTzN1SldXMVdqcFdpRG5aQnZ2VHIxNlhUVGFtRndodU5KYkdvUlZ3azY2UTBELTh2dzFFVTVRUzN6NXlFOENhZ0ZiVjIzd2czUdIB6gJBVV95cUxOMlRyejRFeGJOSl9QemhDdkpsT3lLV0VEQTdlX0RxcmV5MlBSSGpZT2ltUHAyT0VkVE1wRjktb1J4eGNYekJkNTRvLURfR1JDdndJSUdfbEltempQekRlUld2U28wb0FUdWxmbmRheVhsbjRTREV3S1RGTFNrRzlkbmpsdXBIM1lDZUszZm0tenROSzJzdEZYNXBaczRZZ1NZdnVZT2hDek5sU2ZVVEZsa0RvTnFwZGhjNkJKZF9hb0VFb1J4dTI2N3ZJRWVjU2VrM1gtQ3RMNWNHMkZyeDdFeUV1YVQ1SUpHNkx1QlpCdDZybTNVd2FSaUlRd1BRV1NQLWxhYm8xdmtxQVl2dWZ4aHBHek9tcFRtcTRla1VlNHozTzN1SldXMVdqcFdpRG5aQnZ2VHIxNlhUVGFtRndodU5KYkdvUlZ3azY2UTBELTh2dzFFVTVRUzN6NXlFOENhZ0ZiVjIzd2czUQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOc1NlcEpUNWZuQXJLSHJmMjByM1czUVE4UWdDMUtvNnQzLVNZRlc0VFVNSndicHBrTkwzS21IaFBVc1d4bU16bkdPNVFPZlVzaUdXbUtoOENONG9ZdDY0dTFSVDV4ZFdUOVppaGs2b1haY2E1VnhENC1LTVRQVXFaM05acndpZXBHeFB3SEoxeVpYQUp5OC1xQ3lmWmVrdlFVTW96cmZwbmVkdWozb3NDVVlTSHVnV1l6d0M2LWRncVdaTTBtc3Eyd2JoQXhRQUZZT2FreEhNM1ctRTcxb3ZvV1AwZS1Ydi0zT1RUOFJIWjhEcWI4NzBzcVFKUl9UMk1LeExoWmN30gGGAkFVX3lxTE5zU2VwSlQ1Zm5BcktIcmYyMHIzVzNRUThRZ0MxS282dDMtU1lGVzRUVU1Kd2JwcGtOTDNLbUhoUFVzV3htTXpuR081UU9mVXNpR1dtS2g4Q040b1l0NjR1MVJUNXhkV1Q5WmloazZvWFpjYTVWeEQ0LUtNVFBVcVozTlpyd2llcEd4UHdISjF5WlhBSnk4LXFDeWZaZWt2UVVNb3pyZnBuZWR1ajNvc0NVWVNIdWdXWXp3QzYtZGdxV1pNMG1zcTJ3YmhBeFFBRllPYWt4SE0zVy1FNzFvdm9XUDBlLVh2LTNPVFQ4UkhaOERxYjg3MHNxUUpSX1QyTUt4TGhaY3c?oc=5",
    "z": "us"
   },
   {
-   "t": "L’euro fléchit sous 1,0950 alors que la France entre en récession technique, dans l’attente des données allemandes",
-   "s": "www.tmgm.com",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaElBV3plYk5qTXQzTjRwSnRYeXRzLUNFSWZhSzhjTE5VTHphRVphQVoxSGJEeHYzcVNtTVhkaUktb1J2Nk01SnBhYnUwc0JYSlQwRjFMOXZINF9ydDVBYl81UXpNTjFkUUdqTDBxcThWaFJsaVI1eEVSUkY4Z045UnJ4enVyYnBpczdQSHJNVnFkbUt2SXhWU25iMEU1OTdXcThNd2FDZHU2UUhyemZDaHM5Z0NkUnlHODFzREhoWGdvbEZ3cWtXbTBaSkItRTh0TjQ3Q1F6ZlkwR3R1SWc?oc=5",
+   "t": "L'inflation en zone euro attendue à 3,8% en novembre avant la décision de la BCE",
+   "s": "L'Echo",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdzhxdF9qNUMxTXZfa2FuaHNjYl83SDBvakc3TXZ2Y2VUS3R3TFNNcFRpZTNxNS00RU9OQ1R1REVqck1td1JISDFSTXYwbm5tVHJYNFNzTkpDdklocnJ0RmZWWElONFM3R1JLNXIxNTNONlVkbjZ2aHJsdXF2akxwdFpXNEVKNWpFeUdMVWdrUlRaVVRQUHJyanZnamJDOVVIbFZNVHVzN3NsN3JJcVR0eWZEOXkzXzZUZlZHMG1RTFN3Yk9JYTFYZ2J3VFA3al9lbHVqZHlB?oc=5",
    "z": "europe"
   },
   {
-   "t": "l’économie française est entrée en récession, après que son PIB a reculé de 0,2 % au troisième trimestre.",
-   "s": "IsraelValley",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXRSWUxWT0J1Zk9tRmNhTUpjTlhnUkNuYVlpazI1N1MwN1gxc1o2ak8xRzN4bnRLenlCWGl0QnhHTzJwY3lvSjlycWYyZzNZUHY3SDRYNUxnU3p2T1lNTTVlSkYzMmpQNk5DdURRQnRCTC1qSjFLVjFhUEF6OGxfVjRPTlc2V0xoa2l2WGJQZnJoUDhYUDI4QTdkek84WVNpUjdJdHIwbmE5YnFUcEc5aG9aZ3BOaTFUbFJVVVVHMG1VYmxlZmtxTkdhZi1iUHVQc1E?oc=5",
+   "t": "Clôture Paris : le CAC 40 termine quasiment à l'équilibre",
+   "s": "Boursier.com",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHJJQk80c1M4MEgxd2t2ZTgweVhyWmliZjdOOXh3dWhGQTJhdS1nR05hOHdMVjhvS1BSN1FpUjh4WThtb3YxaGs5cEwyaFd0NWs2VVp6REJOYjZOSFpKREZGVVM1NmhvS25GUDlXYWRmeTY4ZTRoaHRkUHk3T0NkVVdZM3VCcm9vdTJYSlVrVnVqdnFvR2NUT3o1aWZSZ2N3TF9BSnNnS282bURlMnk4UEI0bS16YjA?oc=5",
    "z": "europe"
   },
   {
-   "t": "Le CAC 40 reprend près de 3 % sur la semaine",
-   "s": "Zoom Invest",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVTN5NXVYcDdteHdrNlExcVFld1h5YThja1BoTzUxTENuclBZWUM2WkUwRk5LVEZ0dTdESTZsNFk0aVNkSDdLQzFEcFVLOS1HdkJYXzE1cEhaaFV3RFItWU1WTkVpQ1FoWWw3bGRBdDJpNTM2bUozUUVxUlMtRVNmVE5FT2ZXa0tqenpybDZFakxLSXZFbU1pMXVXY2tlVWlBMlE?oc=5",
+   "t": "Le CAC 40 quasi stable à 8150 points, écartelé entre l'électronique qui progresse et le luxe qui décroche",
+   "s": "Idéal Investisseur",
+   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGM4Mk93RzhDZm5jbkhUd1hoMElKTFVmcDBXMUdIeVZWTXV4ZXF6bmFTUmdnaS1kc0YtOHZxRGQyaTRlc3BHWFQ4VnRKcFB1VWI3cDc4cWJINVhTbWJyU3A2cFl3RFk3NGZIT0lUOE9VNkFaanFQaUhiZnlJS05vMlFqTC16YmpNdFdIel8wblpnS3NnNnh0eDdxN0hsWEFPNnltS3NPcjMxX3NjSkM0UkFnc25Mb1IybHpUUloxSDIzMGxjSjgxbDdZYXd4RDVvZVlJV1YtQXpNeEdhQTFsczh2dUNnM1E5a1VaS1FENHZidzBJV0E?oc=5",
    "z": "europe"
   },
   {
-   "t": "CAC 40 : le rebond de la Bourse de Paris pourrait s’accélérer en décembre",
-   "s": "IG",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZG5HbkZrMUlDMlN5bFZvNTNlMHZsWHVXS1JVMHhwRnNBTW9KYUJWOUNnYXhFd3I4OFQ1V3BhUGRiMGFQYUJzd0N3RzZKSHNCUUE1c1g0R2FMZFRHQVZuTDdlRHdIaS1Tb3dZTW9VdmxQU0pDUldkUjJ2ejZNdmVrMmJGX055R25vdzVaZUpwaTJzd0pOSThlU1ZJeVgxZ2VBUE9zNTNZQllZZGp2Q1g1b245LVN3YmRHUTNQVHRJeE1YRDRDZWVBc3JVdw?oc=5",
+   "t": "BCE : la croissance de la zone euro devrait dépasser les prévisions en 2026, dit Lagarde",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU3BHMzJOUWo3U1dJQzc3X21yc3liYjN6TWRWSmtaNUlRUkMzazFWSGp4MFpRYWlSR2J3SENJenEyQ0wweC1rakRfbTRpbWhwcUxkNHZ2cjZtd1Z2ZDh1bjQzbEZydy04NmVjcEd0X0dJSm1fakNmSmd6TGRFTHd6OGk1UDMtMGhqY2dicE5lSENORzBCR0U3UW51QWdWZUY5TDNIWFZhemM2VXI4b20wMmwwZUdVWVdkYnhQRnBVaWVKMEUyb1VBOE9pekVaMlZpdlRIak1WZzAxZ2xITjBUVVFJdkQ4RVF3UnZBMHVTSFVjMUpvRVhEMm1aY9IB-wFBVV95cUxNU3BHMzJOUWo3U1dJQzc3X21yc3liYjN6TWRWSmtaNUlRUkMzazFWSGp4MFpRYWlSR2J3SENJenEyQ0wweC1rakRfbTRpbWhwcUxkNHZ2cjZtd1Z2ZDh1bjQzbEZydy04NmVjcEd0X0dJSm1fakNmSmd6TGRFTHd6OGk1UDMtMGhqY2dicE5lSENORzBCR0U3UW51QWdWZUY5TDNIWFZhemM2VXI4b20wMmwwZUdVWVdkYnhQRnBVaWVKMEUyb1VBOE9pekVaMlZpdlRIak1WZzAxZ2xITjBUVVFJdkQ4RVF3UnZBMHVTSFVjMUpvRVhEMm1aYw?oc=5",
    "z": "europe"
   },
   {
-   "t": "BCE : les hausses de taux jugées insuffisantes pour atteindre la cible d'inflation",
-   "s": "IndexBox",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWk2UGN0TmhxRmVYRmUzMXFkRWxYdTEySWltSDh1RDBfV1JhcHJydmFTVTFYZzRmS0I3TFdjZV93SFE3QVI0R2M3ZkJQbXViUnFOaWozSVo1el9ibVdrYTN1Zk0xMjFXRHlZNk9Vc2wtX1pQWTIzdUdFRWVRQ3U1eFBOdFp6bnRSUHdra1lXWlJIeXRhUlBRU3ozYl9FMGwwVHc?oc=5",
+   "t": "Marchés financiers : un mois de novembre volatil, négatif poyr Wall Street mais positif pour le CAC 40",
+   "s": "Cercle de l'Epargne",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWgtY3pzN2dydzZnSURkVmFhcWRTVzdWR3ktZDVSSXJlVHBBa1dPRS0xY1dNd3VtMmpxUWZOWEl6d1ExOW1yZ2ttZnRnRFNTQU53YXNEak81Y19aMks1dTF0V2VLdzJsSV8tNWN5Q3ZkNDI0SmxJeHN0dTh2emlTZTNtOC14UmtlOVktWDJfV1JEc0JZR0RJaWJxREMxdEV1UGd6aVRn?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "ING : Le ralentissement de l’inflation allemande remet en question le scénario de hausses de taux de la BCE au-delà de décembre",
+   "s": "Zonebourse Suisse",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZGNSUlFTTDNTY0dpcXB3azh0Z2xIeTE0cXhQVzRYaXA0bFJvT25nZzgxSkdIUUNGYkJzRDdPSlpBZER1UjU3ajUtaTQ4dDdSYjZRRXFwZktlNUtHRXNFTGxuZXZ1QW11QUNuWE5TaUtDM2ZlRi1nSjUtN054TVlhbWtRTTBGaVVYVnpqd3A1VnNkSXhoWU1JTGZJVlM5LXF3bkQ3UGtjdUtQRlRsV0FncWlPWjJsV05jY2hzX2FWUFEyVlRnZUJpS3Jld1NGNXl2TlRXbC1POVZkOVBzR0QyR0drc0xvTG56cWV2ZQ?oc=5",
    "z": "taux"
   },
   {
-   "t": "Le vice-président de la BCE exclut une crise de la dette en France, mais appelle à prendre des mesures pour réduire le déficit",
-   "s": "Informat.ro",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGh1X2pRbUdCNFFMOEVJb09rdHAwWERZMmxhWF81WV9WS1ZNUEpST0M0UEttck5vbXR2cFpSVEx4SnFtOTllZFBaQklFVDFYU1ZYUTVzdXh4bWF5SWtUZDBYVEd6MmdZSDA0ckVNd0xKMlVBT2lpdHh2UnF1MlRtemdKaE1EcE1EVkJmY1d4WGVLNWVFNTVYeVQxcHlZamJPRDVoT3RULXFwU2twaTQw?oc=5",
+   "t": "L’inflation allemande ralentit légèrement en novembre grâce à la hausse moins marquée des prix de l’énergie",
+   "s": "Zonebourse Suisse",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSHFZOGxHUTJWbzlpQlROdTk3V0M5dE9ZcFJBYjVraXlyU051S2F1bjBRcDlxaW01cDFJRVpKWUJ6cmRZQ0tTTmpQMmlyMlRyWHNqdi1jcV82emprX0VwYlRqNnBlMXpvT09XMVFMd2l2cXl5SEU1bEhza2EwTFN2UmdybmtHc2lEN1ZwVG5hTU5TWmRlZGs3TzlMRm1FR0FzVFNjMFpDNl9YU2otMUFQZUJJZmxSY21fRjljamtGOGV1MUt4Q3FsdjRWempwbEs0U29RZU96SncyTXl3UjZWSWdpLTNVZjU0SXN1aWFn?oc=5",
    "z": "taux"
   },
   {
-   "t": "BCE : Pablo Hernández de Cos succédera à Christine Lagarde",
-   "s": "Dosya Haber",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV05HOUdGVFFFSy1LeXlfV1lVZUY3Q2F1LWY5N2NsY0Q3NW10NEtETUx2RUJCXzdOR1N4QjVWbE9JeUdGU09XUW5kLUdZWjQySXVaWXdBSnFfdlRJd29oT0M4aWY1UElmVlVyeE5BS2R6dUM2c1ZfVFdEYWZnUUcyRVlJRENfYjJPVExNUUdiTnJDa3hoMjhUa1RPcWVLOHox?oc=5",
-   "z": "europe"
+   "t": "VIDÉO. France: l'inflation ralentit à 2,9 % en novembre",
+   "s": "tv5monde",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFIwVDNYenVrNGRmWGJOVTluVnYwcHZ6MlVhcWc1dm9paU1uVWR4eWVoSWtwdllvSVBURWtWRTBtWWsxeElVSTM3dm1sUzhaMnE4VHBrUWN2b2RFT2ZSeXoyZlRFMXZxWlhSRU1Qdm9CV05qTmZ5XzdRQ282enhFbkYwYmRpWVlvbEgwMnJ5UVRsSFhVcXdOdUF1MkUxUQ?oc=5",
+   "z": "taux"
   },
   {
-   "t": "Le Nikkei finit en hausse de 2,32%",
+   "t": "Le Nikkei finit en hausse de 0,47%",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSV9VN0s2MDhGRmRyVXQ4cVNLcTVzcVFOTEQ1SXBLWEJKeFAydVdTa2pHRkxEZ1JaeUk5cU8xcFdIb2phT3JwTktLdFZrVzNacVl0ZERHUHlBeGpjdnd0VmlxaVRQNlBJYUViQU5EZzdtQVdNVnJlRmVsNWJvaUNoS3Y0Z0lvUGFCcDYtTk54c0xxS0dTdEZBOQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnBBbHB1aVRaTmtyQ2N2NWxVX1lJOVNfMHVzMTR0b0xDcEdSanNVWWFXeG5YYWpvdm1fYTFxODNwV1JzOS0wMFVNem9zeVZ6ZVhBeGc5LVRneXN0WTRFTFd1ZEYyX2hWZl92RDNLckVvSWU0SzJnZG5sY2o4bWxyY2NSTFhCUUxQdFQ5VVlHMW9fbmxBMEVNcA?oc=5",
    "z": "japon"
   },
   {
-   "t": "La Banque du Japon va-t-elle relever ses taux en décembre ? Ueda : « Une décision à chaque réunion »",
-   "s": "재경일보",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HU3dHcG9XcVdyTW1CbGpyYkFOODRBQWozTm82R21DaWF6dlVwWncyRXRPYkFkLTJrU1Y0NVl3YVU1SW1pTE9QbHpmcFBxTmtSQjAwWmdYWVZJd3JxNzY1NA?oc=5",
+   "t": "Bourse de Tokyo : le Nikkei bondit de 2,32 % et dépasse 60 000 points",
+   "s": "Le Revenu",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNi1tTjMyV0xVSTVwSURFZGdyOGpqaHlIMDk0WTJxRTdzaVdILWFyUFh6V0lweUhQRzAtSHljNkQtY3ZaNkRZQ2FoZlV0Skl6eFFYWUpZMTAyQml4MHlCS203SjR6Q29qYk5odW9IV3hNRlJqRkJyc2NJbktCSld6dzVzMFVvajFKa3ZWS25HTnRLcDJEVUhZR0VmcldpQzZaQjlmMWNpdEE5TkpvR2JLM3pKVmpUQWR2RVROZThxMmxwbnhrRzJHOGVxY2RLSzl3bEt6RA?oc=5",
    "z": "japon"
   },
   {
-   "t": "La Banque du Japon devrait relever ses taux en décembre et pourrait atteindre 2,25 % l’an prochain, selon Maeda",
+   "t": "Le gouverneur de la Banque du Japon signale une forte probabilité de hausse des taux en décembre",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3hJWDZvbnRRRktSb1lTc0NteXhhVUdXakprZUZ3Yzludk4wME02eGRUNTZwMHV2TmozNzZZWHFDNEpua3RtVnRpX1Ywd1hLT05PZzNYckZmNzlDY0VzX1k1ZHVZNkJiRThpR0VZVENJVGR5NWV0ckpBWjlYVEt2X3c5Y2laTmZ3N1RRM3l0WU1tOUE3OGpiYldiYUJ3cmowMlZsdm56LUIyaUtsaEMxeXl1QmNqY0pROTZSMVRQak5qeFlGUS0xWEpxa2dwS2p4M3ZPd2czSEtvZjFOZUxRaTlqMVpkUnhvRkY1VGxR?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkVkdDFFOTJ5RWxodGJZRU1oaHhPTDhTMlh1RzlCeWJwOUJ1U2p1NWN4RFIzNDhLTFdYdzBOSmItLXd6UWtySVlURVp0YllGcFpUeEQyNHR4N3h1Vy1tcWVraFBqOG5WZk1Yd211YlN4MXRGUFphSThsQ1NFcG9JYzVwcmRRc0VlWURmVC1KZThkTXBPNjBIU3B1el94SldqU0p5eW96M21fQzhnUjlfbWt1UGxpRTU5ajNKUnU5eFhUbm8xamdHQ0xqQTFvbWZWcm5LdnM1YlZnVjFuRHg3T2ZfSWhQS2NMQUZz?oc=5",
    "z": "japon"
   },
   {
-   "t": "Les actions des marchés émergents s’acheminent vers leur meilleure semaine depuis juin, portées par le retour des chasseurs de bonnes affaires",
-   "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX2RJNUwtcnFWenhjRWdlMjZQSk9RdDBMeXdSRTJCd0k3YkljZ0NuQUdGcDNpTmNMT3Q5RWtZS3ZQNUxUallYR3JCN1E4cnRDTVpRVEVDdUdGMVhXSkZZSGFSNFJTUXBuX0Z2OXlyQ3hwZ1U0NGtLZmFYTEpBUHRfR1Y5b2NSX2ZCY3dPVlE0ZV9ueXplbU1ZYWJFeTZFUUZHSmZpX0JiWG8xNUdDSEtXTHVGRXRsR3pwaFN0Zk5rMTlxYktPRzI3OWRJbWdsMXgtOF8yOHpaeWROZ190Wm4wcS1TZlEyc1Q3LWdybGFtOA?oc=5",
+   "t": "MARCHÉS ÉMERGENTS-La roupie indonésienne atteint un plus bas historique en raison des craintes budgétaires ; l",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPOEdKRFNDRFN5RGxHUFc0ZmhfalZ3UExpN2dYZS1HeE5pSEs4aE44MzktZGoxWkZTbjA3RENvaVBSejdkMDRRMGFqR05MT0FmTlhoemZkc2ZNbE0tVEZjQV9leFpBTUY0ZzRkamtUcS1HdzNDX0FZcnBsRTlfOWpwdGpMeTZLX2pTcnFrMHEzTzlYNnVvZUJwcmJCT2c2dk81U1NiX2pXMXBNQVA1NDVCc0UwcmxsMGlWTjNtU09qQ3N4V3ZPVVVSU25taE5sZFFBYWFfX01KaWl2Qm1YM0FpdnFCVGFQb3lXMWlEdHU0SkUxVGxpZkdzd3dZMTdaZTRqWVR2VTd5TFQwVXlKTDZUMnNWalNLQUZYR3BMb2h4aVBMX3h4eGVrNUF6UTdJRmZ6XzlIMkQtRWs2R3hYZTJVdnhkXzl5dDZDc1dYc2VldnA3Nm9JU0tzLXp3WUpoYnBNRkNJd0NxMGxsNm1jZ0w3bGRPb3RUTU5vVW82WHJhQnVFMXEtZF9PTWxza1ZwRlkzWlHSAZcDQVVfeXFMTVdra3RxamRCalcwRTVZZi1jSk1pakpiSmVfX2s5b1FIZV9FTzRMaWlRLXdlbi1IazFHU0dEaFpBR1Z1MnYzWno1dGRVMW9vYnE1YVdLT3ZLZ184UUgtcUlOaXowa3NFd1BxbXJPS1JNakF5QXNQWmx5b1FKbVMxT05oeTcyWGN6OEw5XzhrZG8xSW1MSGJVWXpTUW90ZHB6dWpFTzF0dUo3aTRwYkxsdE5uSmk3Z3JqTHFNQjMzUUFrU1VGTzN0aEp0UWNSZ2tNbVZVWk9ZUkItT0YwbGFVWTc0ZkxJbzFvOUlYWW04QVEweVNWSmFjaTMwRXVoMU01OUt1RXp5WllNc3hDOVZDb1Vndl82STNkSVJlcnVBQlhkaEltc3p0UmFGTmJCNHlvcGIxd3hDQmZ6VkNUQTk5UENDUHpGdmZtdFU2Z3ZOYzdDM0RwTTVHZ2xYY2s2RHlCbkppdm53YzZvQ20wai1tRHN4YW9UV2lWZkVyc0RTbS1ZQTU3Mm1TTEpJQV9QWGNLQ3dBWjJ5WU0?oc=5",
    "z": "emergents"
   },
   {
-   "t": "Les fonds actions des marchés émergents attirent 36,7 milliards $",
-   "s": "Investing.com France",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVkdobDJKLU9fWUcwd21HRE56aU9qdzNfdzN1VHExVkVYdi05d0hoaWotY1VFRG5mLThYeXh3bU1oNzJnUlo1LS1GZ045TnNpZUtTWjJlYWRGMndfV00yQTdsMUljVGxuZm9CVDFOaEVFWGZkQ2pDemwzQmFJSnBJVFhvX19lY1MxNmIwRGVubFBNNnI3ZnozN3FacDU2bjh2R0Ribkw3MG8zekpHRENaMEJBckJHQUsyRVRkVWxramFWZw?oc=5",
-   "z": "emergents"
-  },
-  {
-   "t": "Pourquoi les pays émergents ont le vent en poupe?",
-   "s": "allnews.ch",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlNERTZWT0xYOUJJdk9yTVBEMm50RkZZWXEyX2JQTUx2VU9ObV9PNkZLZGpLcjcyQV83VnZWNEJxNjBWcjZ1Q3RrcjNndW9oVWpac0p2ekFuejBTVjRTalNLRGkxTVRfZTVUdldoWk5mX2ZTd0liOVRQZ1pCblV3cFo2aWdmLVdveUFkMWtMM0VPNnNnUENtaWM2ZGM?oc=5",
+   "t": "Marchés émergents : un accord d'assurance-crédit de 7 milliards de dollars pour la Banque mondiale",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ1M1c2NBNUNJYlZNVURCZkV4Y21SYVNYa29KRHVQOTFLeW1HTWItWFUzWXNvajVySmN2ckV1MmUzWFB1WTlKWUZiVzV5OFpxdlU3ay1fYl9xaXZUNk9obkdmM2FrMmFTWXVobF9UWENmMjlWZjNZRTJOZjNKNkVvZlJ4NTd1Q3lIRUJYcE1QUTJCODJEVXZ5X2VPSDQxV0pNX3pvems5WWtucVN3YU5YeEI5NkQxMTVZVmZxU3Q1WFZ3WmthUW5oTFZ5RHZZZTFKR1RjTTdtREdBcjc2eXprbVNyZ3I3WTY0TXlsVVlB?oc=5",
    "z": "emergents"
   }
  ],
- "lesson": "Le mot du jour : la « récession technique ». On parle de récession technique quand le PIB d'un pays, c'est-à-dire la richesse produite, recule deux trimestres de suite. C'est ce qui vient d'arriver à la France avec un recul de 0,2 % au troisième trimestre. Ce n'est pas forcément synonyme de crise grave : la baisse peut être légère et temporaire, et les Bourses, qui regardent loin devant, ne suivent pas toujours l'économie d'un seul pays — surtout pour un ETF Monde, où la France ne pèse que quelques pourcents."
+ "lesson": "Le mot du jour : la hausse des taux directeurs. Quand l'inflation est trop forte, une banque centrale comme la Fed ou la BCE relève le taux auquel elle prête aux banques. Le crédit devient plus cher, ce qui freine la consommation et donc la hausse des prix. Pour les actions, c'est souvent un frein à court terme, car l'épargne sans risque rapporte davantage et les profits futurs valent un peu moins aujourd'hui. Mais les marchés anticipent ces décisions : une hausse déjà attendue, comme celle de la Fed le 9 décembre, fait généralement moins de dégâts qu'une surprise."
 }
