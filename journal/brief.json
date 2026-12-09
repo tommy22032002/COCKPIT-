@@ -1,120 +1,112 @@
 {
  "v": 1,
- "date": "2026-12-08",
- "at": "2026-12-08T07:55:00+01:00",
- "title": "Tesla et Nvidia plombent Wall Street, l'Asie résiste avant la Fed",
- "mood": "nerveux mais stable",
+ "date": "2026-12-09",
+ "at": "2026-12-09T07:45:00+01:00",
+ "title": "Jour de Fed : Wall Street a rebondi, la tech asiatique recule ce matin",
+ "mood": "attentiste et nerveux",
  "summary": [
-  "Lundi soir, Wall Street a de nouveau reculé : le S&P 500 a perdu 1,0 % et le Nasdaq 1,5 %. Deux géants ont pesé lourd : Tesla a chuté de plus de 10 % après l'échec de ses discussions de rapprochement avec SpaceX, et Nvidia a encore cédé 5,7 % (après −7,8 % vendredi), l'entreprise ayant retardé la publication d'un rapport financier en évoquant des faiblesses de contrôle interne. Les doutes sur la rentabilité des dépenses dans l'IA continuent de peser sur la tech, et l'indice de la peur (VIX) remonte à 23,3.",
-  "L'Europe, elle, a tenu bon : le CAC 40 a fini quasiment stable (−0,01 %), toujours tout près de ses records, et le Stoxx 600 n'a perdu que 0,2 %. Le luxe a reculé mais les banques ont progressé, soutenues par la perspective de taux plus élevés. Les marchés émergents ont davantage souffert (EEM −1,9 %), à cause des valeurs technologiques asiatiques.",
-  "Ce matin, l'Asie se stabilise : le Nikkei gagne environ 0,5 %, la Bourse coréenne près de 1 % et Hong Kong 0,5 %, malgré une économie japonaise qui s'est contractée davantage que prévu au 3e trimestre. La Fed entame aujourd'hui sa réunion de deux jours et devrait relever ses taux mercredi soir, avant les chiffres de l'inflation américaine jeudi (3,7 % attendus sur un an)."
+  "Mardi soir, Wall Street a repris des couleurs : le S&P 500 a gagné 0,5 % et le Nasdaq 0,8 %, portés par le rebond des éditeurs de logiciels et de cybersécurité (Okta, CrowdStrike, Palo Alto). Tesla (−0,9 %) et Nvidia n'ont en revanche pas suivi. L'indice de la peur (VIX) est retombé à 21,8, contre 23,3 la veille.",
+  "L'Europe a fini dans le rouge avant la Fed : le CAC 40 a perdu 0,4 % à 8 310 points, freiné notamment par Stellantis, et le Stoxx 600 0,3 %. Ce matin, l'Asie recule : le Nikkei cède environ 1,2 %, plombé par les fabricants d'équipements pour puces (Tokyo Electron −8 % après un avis négatif d'un analyste), et Hong Kong perd près de 1 %. Les contrats à terme sur le Nasdaq baissent d'environ 1 %, avant que Nvidia ne publie ses comptes trimestriels qu'elle avait retardés.",
+  "La journée sera dominée par la Fed, ce soir à 20 h (heure de Paris). Une hausse d'un quart de point de ses taux est attendue presque à coup sûr : l'enjeu est surtout ce que son président Kevin Warsh dira de 2027. Le taux américain à 10 ans reste autour de 5,00 %, et l'inflation américaine de novembre tombe demain."
  ],
- "forYou": "La baisse vient surtout de quelques géants de la tech américaine : ton ETF Nasdaq-100 est le plus touché, ton ETF Monde un peu moins, tandis que le Stoxx 600 et le TOPIX résistent bien. C'est exactement le rôle de la diversification. En investissant chaque mois, une période agitée comme celle-ci te permet simplement d'acheter des parts un peu moins chères : pas besoin de changer de plan.",
+ "forYou": "Cette semaine, ce sont surtout les grandes valeurs de la tech qui font bouger les marchés : ton ETF Nasdaq-100 et, dans une moindre mesure, ton ETF Monde peuvent encore varier d'un jour à l'autre, tandis que le Stoxx 600 reste plus calme. Une hausse de taux attendue est déjà largement intégrée dans les cours. Pour un investissement mensuel régulier, rien ne change : on continue le plan, quelle que soit la réaction de ce soir.",
  "zones": {
-  "monde": "Les inquiétudes autour de l'IA et l'attente de hausses de taux par la Fed, la BCE et la Banque du Japon d'ici au 18 décembre rendent les marchés nerveux, mais la baisse reste concentrée sur la tech américaine.",
-  "us": "S&P 500 −1,0 % et Nasdaq −1,5 % lundi, avec Tesla (−10,4 %) et Nvidia (−5,7 %) en première ligne. La Fed se réunit aujourd'hui et demain ; une hausse d'un quart de point est attendue mercredi soir, malgré les critiques de Donald Trump.",
-  "europe": "CAC 40 stable (−0,01 %) et Stoxx 600 −0,2 % : l'Europe, moins exposée à la tech, résiste. Le futur président de la BCE, Pablo Hernández de Cos, a promis de rester ferme face à l'inflation avant la réunion du 17 décembre.",
-  "japon": "Le Nikkei rebondit d'environ 0,5 % ce matin malgré un PIB du 3e trimestre revu nettement en baisse (−0,8 % en rythme annuel). La Banque du Japon devrait relever son taux à 1,5 % le 18 décembre ; le dollar vaut environ 160,5 yens.",
-  "emergents": "EEM a perdu 1,9 % lundi, entraîné par Taïwan et la Corée, très liés aux puces pour l'IA. Ce matin, Séoul et Hong Kong rebondissent, et la Chine a annoncé des exportations en forte hausse en novembre (+30 % sur un an)."
+  "monde": "Les marchés retiennent leur souffle avant la décision de la Fed ce soir, alors que les doutes sur la rentabilité de l'IA continuent de secouer les valeurs technologiques.",
+  "us": "S&P 500 +0,5 % et Nasdaq +0,8 % mardi grâce aux logiciels. Ce soir : décision de la Fed à 20 h, puis les résultats de Broadcom et Adobe dans la nuit ; Nvidia doit aussi publier ses comptes retardés.",
+  "europe": "CAC 40 −0,4 % et Stoxx 600 −0,3 % mardi, dans un marché prudent avant la Fed. La BCE, qui se réunit le 17 décembre, continue de préparer les esprits à une hausse de taux.",
+  "japon": "Le Nikkei recule d'environ 1,2 % ce matin, entraîné par les valeurs des semi-conducteurs (Tokyo Electron, Kioxia, Disco). Le yen reste très faible, autour de 161 pour un dollar, avant la réunion de la Banque du Japon le 18 décembre.",
+  "emergents": "EEM a repris 0,7 % mardi, mais Taïwan, la Corée et Hong Kong reculent ce matin. En Chine, l'inflation de novembre est restée très basse (0,6 % sur un an), signe d'une demande intérieure toujours faible."
  },
  "markets": [
   {
    "k": "^FCHI",
    "n": "CAC 40",
-   "v": 8346.75,
-   "ch": -8e-05
+   "v": 8310.46,
+   "ch": -0.00435
   },
   {
    "k": "^STOXX",
    "n": "Stoxx 600",
-   "v": 654.99,
-   "ch": -0.00245
+   "v": 653.23,
+   "ch": -0.00269
   },
   {
    "k": "^GSPC",
    "n": "S&P 500",
-   "v": 7222.54,
-   "ch": -0.01021
+   "v": 7257.08,
+   "ch": 0.00478
   },
   {
    "k": "^IXIC",
    "n": "Nasdaq",
-   "v": 23826.03,
-   "ch": -0.01491
+   "v": 24026.1,
+   "ch": 0.0084
   },
   {
    "k": "^N225",
    "n": "Nikkei 225",
-   "v": 59900.07,
-   "ch": 0.00464
+   "v": 59293.49,
+   "ch": -0.01198
   },
   {
    "k": "EEM",
    "n": "Émergents (EEM)",
-   "v": 58.03,
-   "ch": -0.0186
+   "v": 58.42,
+   "ch": 0.00672
   },
   {
    "k": "EURUSD=X",
    "n": "Euro / dollar",
-   "v": 1.0866,
-   "ch": 0.00411
+   "v": 1.086,
+   "ch": -0.00105
   },
   {
    "k": "^TNX",
    "n": "Taux US à 10 ans",
    "v": 5.004,
-   "ch": -0.00358
+   "ch": -0.0
   },
   {
    "k": "^VIX",
    "n": "Indice de la peur (VIX)",
-   "v": 23.26,
-   "ch": 0.07337
+   "v": 21.83,
+   "ch": -0.06148
   },
   {
    "k": "GC=F",
    "n": "Or",
-   "v": 3798.7,
-   "ch": 0.00367
+   "v": 3779.8,
+   "ch": -0.00456
   },
   {
    "k": "BZ=F",
    "n": "Pétrole (Brent)",
-   "v": 89.68,
-   "ch": -0.00234
+   "v": 88.21,
+   "ch": -0.02799
   },
   {
    "k": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43516.8,
-   "ch": 0.01471
+   "v": 43791.28,
+   "ch": 0.00433
   }
  ],
  "agenda": [
   {
    "d": "2026-12-09",
-   "h": "matin",
-   "t": "Inflation en Chine (novembre)",
-   "z": "emergents",
-   "level": 1,
-   "impact": "Une inflation chinoise faible (0,6 % attendu) montre une demande intérieure encore molle, ce qui compte pour les actions chinoises de ton ETF Émergents."
-  },
-  {
-   "d": "2026-12-09",
    "h": "20:00",
-   "t": "Décision de taux de la Fed + conférence de presse de Kevin Warsh",
+   "t": "Décision de taux de la Fed, prévisions et conférence de presse de Kevin Warsh (20:30)",
    "z": "us",
    "level": 3,
-   "impact": "Une hausse d'un quart de point est largement attendue. Ce que la Fed dira de la suite pour 2027 peut faire bouger fortement le Nasdaq et l'ETF Monde."
+   "impact": "Une hausse d'un quart de point est quasi certaine. Les prévisions pour 2027 (le « dot plot ») peuvent faire bouger nettement le Nasdaq-100 et l'ETF Monde."
   },
   {
    "d": "2026-12-09",
-   "h": "après la clôture US (nuit en France)",
+   "h": "nuit (après la clôture US)",
    "t": "Résultats de Broadcom et Adobe",
    "z": "us",
    "level": 2,
-   "impact": "Broadcom est au cœur de la vague IA : ses chiffres diront si la demande en puces tient, avec un effet direct sur le Nasdaq-100."
+   "impact": "Broadcom est un pilier de l'IA : ses chiffres diront si la demande en puces tient, avec un effet direct sur le Nasdaq-100."
   },
   {
    "d": "2026-12-10",
@@ -122,23 +114,31 @@
    "t": "Inflation américaine de novembre (CPI)",
    "z": "taux",
    "level": 3,
-   "impact": "3,7 % attendus sur un an. Un chiffre plus élevé ferait craindre d'autres hausses de taux, ce qui pèse en général sur les actions de croissance."
+   "impact": "Un chiffre plus élevé que prévu ferait craindre d'autres hausses de taux, ce qui pèse souvent sur les actions de croissance."
   },
   {
    "d": "2026-12-10",
-   "h": "matin",
-   "t": "Décision de la Banque nationale suisse et audition de Jensen Huang (Nvidia) au Congrès",
-   "z": "monde",
-   "level": 1,
-   "impact": "La BNS devrait garder son taux à 0 %. L'audition à huis clos du patron de Nvidia peut raviver la volatilité sur l'IA (horaire à confirmer)."
-  },
-  {
-   "d": "2026-12-11",
-   "h": "journée",
-   "t": "Date limite de financement du gouvernement américain",
+   "h": "à confirmer",
+   "t": "Audition de Jensen Huang (Nvidia) devant une commission de la Chambre des représentants",
    "z": "us",
    "level": 1,
-   "impact": "Sans accord au Congrès, un blocage partiel des administrations (« shutdown ») est possible ; c'est en général un bruit de court terme pour les marchés. Issue à confirmer."
+   "impact": "Nvidia pèse lourd dans le Nasdaq-100 et l'ETF Monde : toute nouvelle sur ses contrôles internes ou ses ventes en Chine peut raviver la volatilité."
+  },
+  {
+   "d": "2026-12-14",
+   "h": "après la clôture US (à confirmer)",
+   "t": "Résultats d'Oracle",
+   "z": "us",
+   "level": 2,
+   "impact": "Oracle investit massivement dans les centres de données pour l'IA : ses résultats seront lus comme un test de ces dépenses."
+  },
+  {
+   "d": "2026-12-16",
+   "h": "14:30",
+   "t": "Ventes au détail américaines de novembre",
+   "z": "us",
+   "level": 2,
+   "impact": "Elles montrent si le consommateur américain tient malgré des taux élevés, un moteur clé de l'économie et des bénéfices des entreprises."
   },
   {
    "d": "2026-12-17",
@@ -146,7 +146,7 @@
    "t": "Décision de taux de la BCE (zone euro)",
    "z": "europe",
    "level": 3,
-   "impact": "Une hausse est attendue. Elle peut soutenir l'euro et peser un peu sur les actions européennes de ton ETF Stoxx 600, tout en aidant les banques."
+   "impact": "Une hausse est attendue. Elle peut soutenir l'euro et les banques, mais peser un peu sur le reste des actions européennes de ton ETF Stoxx 600."
   },
   {
    "d": "2026-12-18",
@@ -154,38 +154,38 @@
    "t": "Décision de taux de la Banque du Japon",
    "z": "japon",
    "level": 3,
-   "impact": "Hausse attendue à 1,5 %. Un yen plus fort augmente la valeur en euros des actions japonaises mais peut freiner les exportateurs : deux effets pour ton ETF TOPIX."
+   "impact": "Une hausse est attendue. Un yen qui se raffermit augmente la valeur en euros des actions japonaises, mais peut freiner les exportateurs du TOPIX."
   }
  ],
  "headlines": [
   {
-   "t": "La bourse asiatique se réveille ce mardi «avec une nouvelle gueule de bois importée de Wall Street",
-   "s": "Le Temps",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3dKSEFrNGhNbWJvTm5Jdlpkdl9MWmlEbGJwTURvMGxzLXVqR00ySDRxeERVal9ZSm1xeEpyN0NKT3NYUHQ2Z2pmWDEwZ1lkZDI3anJEbkNSZHhBQ2hnX0k2Y1pEWEhRd0VPb1BueHhfLTFPZDJ1TnF5TElkS1VfNG5hZTJld2VITGZidkd1NW1rMnV3c2dHWUtoZ0dEaXUzR0t1TnJFREhFSkhhX1Jhd09PU0d5SVhXczBDM1hTaUwzWl9jSkxOZVhFWjdZZkk?oc=5",
-   "z": "japon"
-  },
-  {
-   "t": "Le Nasdaq chute de 1,5% ; Nvidia et Tesla entraînent la vente avant la Fed",
-   "s": "TradingView",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WUWlTQWVHNk8wSzNrckFxTFU4aGdiMWlRY2J4Tk1mbVlVeDhNMXJPU1ZJelQ3Yk5SeEE0MDZ6QTc2ZWJ3WUI3N1B1dlRSR1EyTkdqbGNLMG81MXBjaF81ZUMtQ21IZw?oc=5",
+   "t": "Point marchés-Wall Street termine en hausse, la tech rebondit",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGlUMlRSaXBHYWJSbnYtY19NN210ZHlCX3lGWlhnM2lsQmRTOUdEdTU1OWZYdkpyMjNNa3N0MThwYWYwbV9zYWhxNXhORlM5cjNxTm9WUy1kWE96dmxuRXk0d2N3LWVHWFhzUlY4bUdtcVUwYVFmaTFtTXdCeU5CUjgwR09ZekJLa3Z6NTVrZXQ0YXpWZHpOcXg1V0U4Y0xUdmpYeGpLUGhsVktaUlQ2clB4VUxrR2ZKZldVTlVn?oc=5",
    "z": "us"
   },
   {
-   "t": "Wall Street clôture en baisse, Nvidia pèse une nouvelle fois sur la tech",
-   "s": "Les Echos",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa1VGbmxJZXYxbDJ5LWxxZzVBWklpbDBoVjUxOEc1TmVlSG1lbzRsZlg4QWRTVEpHOGZMdEtNTURGcjZUWVpEMnFxTEh1dllwUTVkaFVid3VqYzJvdGM4dFRibFc3cHZLRk1tbzZhZGFvMUl0TjFKc19ieUZaa1hMOGZDRFBkcXhvYWluMFN1Sk02ZFdadzYxMHIxd0FIdlZONklXNGZrM3loeERUcnlTeHBjX2dhMllDUUNfVDB0VHVfV1hLVk83RnVuTFV2YjR3c0RLTjQ2MF92bHdL?oc=5",
+   "t": "Wall Street rebondit : les semi-conducteurs reculent, les éditeurs de logiciels progressent… Les trois grands indices terminent en hausse",
+   "s": "www.theconnectmoney.com",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pS1hEdjkzdTEtT2pqRTRqSlRVWEo4NHU0cWwzQmdlYTVERFNRUk9ibnMxNTlvNjZLcGNsTThmN2FGRy1XQTY4c2xWY0dkZHQ5WFhPeUJDSDU3UHRueDlVdw?oc=5",
    "z": "us"
   },
   {
-   "t": "Wall Street clôture en baisse, Tesla et Nvidia font chuter la tech",
+   "t": "Wall Street clôture en hausse mais Tesla et Nvidia ne parviennent pas à rebondir",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenJKYlZNTkZTaDJaeTIwNi1UTGpBZ1BrcXQ1VW40Sng1d3NQTjZTZkJuWVk4VmR5R2djcVpmYUZmMHYzY0J6X1JpYnBtWDVsN0lPXy1Xb19IQXhYYVVfN3ZoS1dSLWUwZWRMZ3phWFZrdTlrY1pXSDYxbjVhSUIxOUhEQXpUN2pBV3pUZW1kU3lUVlNLeHhzUXBqNVB1UDdtZExSWllsbFB0dmNiVTJ1Y3VtZXBPcm0zS2hKWXZuczhLSDA?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd09KbDA2VDNfNDNRWWFtNnp6bFVvd0xkcVpwUFU1QW1IWDRHZERfU0EzN3dzOWh0eWw5NzRISTd2bS1sX2Z1WmU4TTFHTUtoOHd3cGsxMDRjUEVQc1VTdWxXYjY4MW8zUnhTODNPUF9nLXMycEtEUnpqMGt3Q0xuRmtfZXBHbHlNb1M5d2pJeEp6UXRrZG5NeW8wdWhuOWVqMEhwQUJYeGNObHcxTDNRWFlVU20wTzdkbjV3RE9KUHFSYnJxRTBpOTZ2cUk1bU9IZ1Q0b3NjZw?oc=5",
    "z": "us"
   },
   {
-   "t": "Wall Street prolonge la séance et doit faire face à un test de liquidité nocturne",
-   "s": "Boursorama",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOXBaRnowV19QSWJkbjF6ZG1CQ1FKWG83YkxVVnpSRmJOSHhsa2xGdU0xcnVFTXBwSVVhRWNFNmhmWlJHd3VQc3pTcGY1YWhwQ2wzNTUxejlCNWpVaHRQYl9NbWNhWUxfOE1OZWMxWmZZNmlOa0pWTzBRa3hWRWlpUU1lTXZjd3FzcTRQTjBZRE9qdzNNUGVLak1wSWM0MHFDaFhRVmw4enZDSm1UVkMwekxqU2NacmZKV2Y2UUNKb1BMSHN3d0Y2RUZsWWhhRkh4SEJNWGZ0NlcyV05ORFNNWmdyVWNYOEN3YXVVRDBuLTnSAfYBQVVfeXFMTWdyQ19LQmhFVkxDdTZ5OGlkMFRTWVBQTmh5ODAwMU83eGxIN0EtcFFIb2taZTRodVpCVjhUclFSWjVaQS1EV1pnbi1zRDJFc0NDSFhKMmRCcWJNZVVzUkNjNzdpb01jY1JuT1owbFNFSzdRdkhBSzB0cWxMOVhzN3FZeVpobGZ0X3BVZklIY2ZfdEFhMUxpTFRhakYtVGVra3htUDM3QTVHRHZERHBBdUE0YkE3OHZvUl9Id2NpS1E4MWtCUU42Uno1QW9aRUFXUEdfS3ZIVVk4U1k3S1VRM252dHpPb0xwYTVIb0tmTlQtZlN4T3JB?oc=5",
+   "t": "Les contrats à terme sur le Nasdaq accentuent leur baisse à 1,0 %, tandis que ceux sur le S&P 500 reculent de 0,6",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSGNwXzdwemptYV9kcUd1OTVIVWVyWEhTazN3c04yaFdzMFhWT0dxZTRUTVl1MHdtSzUwLVhWTWJHMkF1UUtiYlRDY1VwcWlKbkVjSkpfNlpNOGxQbTFQRVJ4WVdFZjZYRDVxNERmNHVpZ1dxUGNkUkhkX0F0RWZSSWI5Y05iOHJxYXVZcTZvSWZ3ME5LNFlFc3dONHlKMjZPT1B1OXJDbTNVQV9XQllqS3AzY0IwWVdpNEY3S1ZrbzcxUHdIR3FuY3MyMnd2TVYxTThsYy0zSmNtX2ZYam56ZVJOa2NWV1AzMVVyZGtFQQ?oc=5",
+   "z": "us"
+  },
+  {
+   "t": "Tesla dérape en bourse et SpaceX vacille, après l’impasse sur leur projet de fusion",
+   "s": "L'Echo",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLURQSFFOWC1LbWN2ZzhWQ2pQLVgxeDU5QXhlM3h3YWxseHBzOTZwNktrUUI3ZXZhSVlMUUtMSEpOS2xid0NfeUtUbUg2SVlqVVRlT01zTUhGZjNST1lGd3F0UW9JUFIwX2ZHSmZna3BZci1mLWdXUWNkTm0wZzNNT2kzX2NvWjl6aXVpVUNNdWlyTzJYVEdwTmlCSjJrcm5TcXU4ZXJFXzFOU3FobmI2eldEd0dMM2tab05VYWNvOTNUdmpfUWh0THhvaUw0QXpFNU1IVE52S0lKeDRZVHdCVXZsUk1HWFI0bEpxbzhWZnl1S1k?oc=5",
    "z": "us"
   },
   {
@@ -195,89 +195,89 @@
    "z": "us"
   },
   {
-   "t": "Trump affirme qu’il réagirait avec mécontentement si la Réserve fédérale relevait ses taux d’intérêt",
+   "t": "Wall Street estime que la Fed avance sur une ligne de crête en matière de taux après ses hausses",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWnFIN1pWb29ORUJTYllKUFpGWGx6VTVfZDJzSkQwcHBlVXJIX1YwWF9qWnN1VzNBVHdnQWc4TmlNckVXQkhMSWVKWmVaYlkxM2xaTzdpYVdJTHB0U3BqSUwySE5acElVSTRxZzhOLXBvU2d2S0l0a2NtaUVGajhjbGYtdTdvTmdOWUhrNlNIRDRTdkw2SjZ5UVh4eVlVaWN5czllaXZzMllKeWc1Tm1CLW1yOXpNN0VuNVFsNS1SVnVoTHBvZ29KSmJrZGpnUkJRaDJkSlU0d0NvUzh2ZlFFREZ2WjA4U25UcjBHUm52Yw?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPb1p0Tmlqa0hka00ta3BmcGpvdjBORS1ld19VZ2VURVluZ3VIU1pXTW1fNDBVVUhqQkN1WllEeFgzQXh5WlRXYk1NRk9WZjhWLWZqakJzTUhHRGNMcVRfYjQtcXRRempRYk8yRXVIazlFbVNkLW9sbGpMVGRyd0pmTmlZQ3hZWWRIOEVESy1ObDAxMF9LQ0VNYVRjSUlyQUZ0TmdnTzRCSUFPdHlmV3kzRkRHM3NyRGZJWEM4Y2JNVjBXNnR0VHphNWoyX181WWp0T282UTdsS2Y2bHVGdlBiY1gxN0xfZS14Y0pHSw?oc=5",
    "z": "taux"
   },
   {
-   "t": "Fed le 9, BCE le 17, Banque du Japon le 18 décembre : 3 hausses de taux attendues en 10 jours, ce qui bouge pour un crédit et la Bourse",
-   "s": "JeChange",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZFpFYTRmNHRSai1icVMwVDFURW5fZjlidktkV0JHMDVKUmtVUjRDbmRUcjhpZHVzc0I2cFp3MjRMc2FfODd0NUxZclc5Sm9TalV6RVhQTlNGemJvSWpXcTU0Wm16Y0xDaXFsTHR3bzZVdnZUWS01ZmI4WmdOUnpqVmlnU1hna3BnUUJ1R1BwSTFhblJoRmwzaWlKLTdLb3hRVU5YRkdTNUo?oc=5",
+   "t": "Fed: hausse de 25 pb attendue, mais pas de cycle de resserrement marqué",
+   "s": "allnews.ch",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUTdJV3o4TFpHM1dfWVlrb2ttalNyd3E3cWhrbDkxMThxb1NlUDF3bktzSnpQQ1ZOdnAtbXlDaXBvMk9tdGZBR2hoRmlyVm5zZ0ZQV25YdmZHRU5ESUxUdWlkM0VyWXYzUjlLbWF5SnJCajV6alhWZGN3d2J2MkdJMC1NOFNqci1LZjlZMkFJX1BxaW5GTmFxbzlDVEVqLURoTzFYRXR0amw1TjBDY3NteDhXZEZSNGk5dlNB?oc=5",
    "z": "taux"
   },
   {
-   "t": "Fed, BCE et Banque du Japon : trois hausses de taux attendues en décembre",
-   "s": "Le Revenu",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZWZ0SmhuTzI4cE5vZmNsZ0IzN09xZms0b0ZsMzlSbjZ6WE1ybENPdzgxdVZJb01VYWlKNDlHNEc2SGo1aVFRRGQxejVmM1VqRndxWVhTR1JfOFlUMlFZT1dMYkNlYzFJR0FtQU5SN2pPZFpVdlQ4OFROcGxIQm5LdTdHYjAwWkN4UUV6N002VEFzakNMZFNGV1haaHFPQjNNTDBQWWR5YmQ2WXVvZ3JFVWNjaExrT0pIbXBEYi1jM3VmYzhLOXBWQkpYcUdjNGxHdVJubUJpbkZOck00MVNWWU9kUEpfSFk2WHFiYmlSTEFSMlN6cy15RG5GVQ?oc=5",
+   "t": "Inflation américaine : la Fed en passe de serrer encore la vis",
+   "s": "Bourse Direct",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdWU4b0hFZ3R3M0lxZzk4ZGFVZVc3bVZ2VjFOXzAtRzJGRUFmUzlfM2tOT3lTekRtX0xHMkpIS0ZzbHpMc1FtbU93R1BDZzRPMEJ6aExtVi1RSGpZd3dTOTdEMzNHZmVEVHlvY2kxUXNfOEhtWk5vM3MtR0lrb29uVDJGbHlNaXIwQWp3SUdzcmxwUG80SjBGcUl3Y0FkMVVoLXFwdE0yZHMtQ1VJY1VPdXVBaUx2LXBaTTJ3QU9zMGxaZWsyM24tQ2dCUDJiWV80TGdPejhYZHBDMlJCVndKaFlQbWo4eFFRUXVQVU5ibko?oc=5",
    "z": "taux"
   },
   {
-   "t": "CAC 40 à l'équilibre, Nvidia... Le Journal de la bourse du lundi 7 décembre 2026",
-   "s": "MoneyVox",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGV1MURITER2azQxLVd6X2picWRkdHMyaTlGalN3aHR6dUJ5TkoxLU53alBtOE84T1d0MlRJdGdQRzVFMVRrQWNOS3VUWTRRT1JxaUtYREdxTVdlS1p5UTM4R2RfdThCOF96Y21MWUpUWUhCbFM4cjZYdnlPU3R2V2VLRUtOM2ZRUTduSkhOZXV1RTJEWTVRZlNhSFpUWTR0cWo3S2dQRmNBWXNZbUp3YndNRjBDR1RaQnJFZW45Vnc?oc=5",
+   "t": "Les Bourses mondiales sur la réserve en attendant la Fed",
+   "s": "TradingView",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHOXNpekFjeWhTR0hKcV9XNGxacnRMVnNCdWVMd0VsYXRQSUFwNWVPbFNoWi1HNHNGWGtwU0RmekV4bGNvLThQTDM4VDhQOXFrQ3V0WUprbkhCSEJYZGt1T21R?oc=5",
+   "z": "monde"
+  },
+  {
+   "t": "Clôture Paris : le CAC 40 retombe sur les 8.300 points",
+   "s": "Boursier.com",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYnM5d0FvaXd2djB2UEhXek1pQkpSSFd4bG02M2VPRFhEQ2c4QmtFRmg5WnBYOFg0LUhQSDVDekhMY3ZLZ296NUxyZ2pocGR0S1N0ZWowN0RBdFhaN2prR3RSdERka1MzSW9qRXJsbFgtUFJPeGZWLWEzR0MwNU1PS3h5dU5zbVR6RXpBVzI4WGZMWDZVaVh0aklhTkI0S2FMVzZTVS13aTBnYVVXYVI4OFhnbw?oc=5",
    "z": "europe"
   },
   {
-   "t": "Le CAC 40 termine quasi à l'équilibre, écartelé entre le luxe à la peine et les banques en forme avant la Fed",
-   "s": "Idéal Investisseur",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONGJKV2l3RVVENEw5UU9CQVVNQ2dSWE5JR0JUd1c5eXVvU0FtOWU4aGJTaFM0RTY0ME44N3lRN3dTQ21rU0tTMFE0alhpcW95aFVYNVd0WVNJSlRFUWhNV293VTlrNC1QR1BNc1EzME9qN2RZaGJnbWZXZ0FrejhIMlRRMC1vcWsxeGJRSkQ3aGg2dFE1bm9McmxxQThyZDdzVUpCWmJaUTdPVUN3RVM3RTItWExtejJkc3N4Q3NfNDJzejVJZXNmZnowcW9iWjZZdE00WDFCa3lCa3pDZlhZamJoY0Vod2dBX0wzREg4MVV0V1RqNXQtN25YanM?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "L'Europe s'essouffle en fin de séance, Wall Street à nouveau sous pression",
-   "s": "Boursorama",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWjRxcUxNT0hZenkyTTdSZUxRZXBGaTIwa3pYSF94dmREazd2YzktVVktUmhYMWpSd2wwOWhPX3hZQm5tZ0xCQ0h4QWY1Y0NmZko3YjlDS0FGOEFTS19QRF9WbHNNZUduaHhQYmZOTGFWSHJUT0hHc053NWdfa0lKMjVia1FnWWtZNHhrVkNoOFkwbDlYX1R6aHVWUWtEdlZfeVdta2RmcllCaGNaQzFaaEpjQ1FWYVJMNmM5MUdPcVp3ajJ1eWFIc3NRVWY4SHhmQkZuQVg0OW5yby1Ua3VDdTNCSjlrcUNfYXg00gHrAUFVX3lxTE9aNHFxTE1PSFl6eTJNN1JlTFFlcEZpMjBrelhIX3h2ZERrN3ZjOS1VWS1SaFgxalJ3bDA5aE9feFlCbm1nTEJDSHhBZjVjQ2ZmSjdiOUNLQUY4QVNLX1BEX1Zsc01lR25oeFBiZk5MYVZIclRPSEdzTnc1Z19rSUoyNWJrUWdZa1k0eGtWQ2g4WTBsOVhfVHpodVZRa0R2Vl95V21rZGZyWUJoY1pDMVpoSmNDUVZhUkw2YzkxR09xWndqMnV5YUhzc1FVZjhIeGZCRm5BWDQ5bnJvLVRrdUN1M0JKOWtxQ19heDQ?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "Zone euro : le futur président de la BCE appelle les pays à assainir leurs finances publiques",
-   "s": "tv5monde",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYlVCeXVMUXktVEFWTmlnbU5qSlh5Vkw3NXdYTy1CRHBONUcwVXN0Y200YmtoYV9XSDNQbmN1QW8wbVlWUDQ1ZHZaMnBmT01TTm5VSHFXeHRBR0l1M0s2REhabU5nbmVyQl9KLURnMktOM1ZvTnlFTGp4dTJMYmkyZDA1S25USy1lSGFBQU5WTmVUWWtEY1lwWFBPNjQwZ3RXNkMxX3J6ZXBSUERHWEZiMGx6TkkyZnl2eWY1bWFEZTJweklEcGJLbC1HZXJJT1hNUVN3OVd4OWFiYzQ?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "Le futur chef économiste de la BCE appelle à une \"inflation sans souci\"",
-   "s": "Investing.com France",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGNFT01BczRWVzNOUXp5UTFCX1lYN0JudjVXdmlaaURmaTNjLV9NWlk4VVVOcHJJSEpDby1YeTNZMmVtR1NWaFZJVDhQbGtjSlE5OEVLTmV1Sy1kUUFZRnNUR093dS1zWU82ajdvU1dOM0F1dmcySFQwZFZ4Q3IwMFJ1YlVrTnZURXB4dzNfb283ZXFVMmU3U3R2Z0FjN3M1TTlyVXFwcmRwQmdvNGVZMXdHeUlNVExKY0dhbA?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "Le yen reste ferme malgré un PIB décevant au troisième trimestre",
-   "s": "www.tmgm.com",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSWVrRDBERzRUeXJIVGFPeEs4c0pKZU1QUnlwVUEzSEhEaUtSVkNKRHJuaGhiNGdqdm9ybXVYdVBxdEpwZVVmSWIwWUdNMUFuOWJFQ0pMTUx4MTgyNEoxYjJEdHd0eUJvV0RkU3BVV1pORkk2M1EwVnNzRkhkdzJHdnZCUFR5ay13dzBqb05DSnFtTVIyc3I1RXp6OElXLWFpUGdOQUtENnp5SEJDQmhTdWEyTmFHZmlkNmFlWktSWQ?oc=5",
-   "z": "japon"
-  },
-  {
-   "t": "Le Nikkei japonais recule, les valeurs technologiques suivant la faiblesse de leurs homologues américaines",
+   "t": "CAC 40 : la Bourse de Paris termine en repli, Stellantis a pesé avant la Fed",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaWNWMXpXMXFfbGFZS0xFWVNlMkpwRzk5X1VabUxqT3M4UlZvdFktSVNiNWt4TE9ocmFlVzc1eFo2VUlMNmVzQVNIN2VnSmZXMXhzVnJHQkdPR1Y0d3A1UFZMamNPdjZtTktXTk5CT29qZ0lOc3pmWFQ5T2RxRGxGWkFlS0RtbzJMeW9tSi15WmU3Q2lHcHJvY1JrR0tRb1R1dS0tMENmMUdvbVpnNERxZ2F3VmN6UDVCYnh4VEloLUdQeE54QzlPTmdJUXItdjBkUkNPRXF5UWZFSnhyQWFGTWE0cjVmMGVoeFBPeW9lNEE?oc=5",
-   "z": "japon"
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHcxcVRTcUJhNXBoLXFLdXpybkRsamVMTmNBVHFPcXhBSjdseUh0bFBReDAyMWlYM3k4VS1KeXdBTDJtVndMaXdWaVdKdm94a0p2aTAxY0N3ZXFkNE1fSjdZaUV0bmNxRDloWnJIc0ktQk01SHlpcjZhUG5PLVJsSHlmMVVPQ012NFpPbjZfelpQVGJBT2JBbU5ocnJSakRjVXE4UVlrdTZCRHJZeDZwNk1qRWxqai1ZMEQzOUtnaW90eUVUTUhVOG0zeVNoUQ?oc=5",
+   "z": "europe"
   },
   {
-   "t": "La Banque du Japon devrait relever ses taux en décembre, mais reste prudente face à la perspective d’une hausse consécutive, selon des sources",
+   "t": "BCE : Philip Lane fixe les conditions d’une aide à la France",
+   "s": "Challenges TN",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTE9KZkVqc2w2WGdHRzlkWktGczlJSTA0azJ5WHl1TlllQlFZNU5kU1VjQXZFeWZoOUZHdzVVTHFXOVY1akZXOFlGbnpnMGpSVHRxUmpKX3VyckJNYXhud1R6am5UQmRXQVE5U3pLbGlocVdoWGRPbWpyVXBLWGtkZ1duXzE4Q2JRT2Z2OUJQbWltNUh3S3dWckIxNA?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "Exclusif - Le vice-président de la BCE Vujčić appelle à des politiques saines alors que les partis à la marge gagnent du terrain",
+   "s": "Mezha.net",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWFrdGg3bk9jcDdwdDJ3TUdzVklVWVJGX2VBZlRLRVl0ZVdKY2w3SVlONnAzVnJwVUxYeklURE1vNGhRbFoyaUNkNVAteEUzLWVaRlpOTjFENkxzbzFZckVfZERxX0c0cC0zNWxiUXhnamdJUlc5RFVyVDRnSWtTR2NtSThzR2U2R0dnSzBVeVdjaEtG?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "Les marchés européens prudents avant la Fed",
+   "s": "allnews.ch",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXBodVdfSHFPNDFxNUFwTWNOY1VNNlI2bUFtWUxlWE1FTHp2cWdtZDRnNXNmT01RSEtWZHVwZFZBaHI5dk1INzFUaklRZGFRaDk5ekt3R0ZpbE40NnlJZnl5a3RIMmY3Ty1OYWctLVdNQXNRNVFmYmRGbFVVTTVRYTktQnJCNENscmUyRnZhb1lCXzJXajFRYQ?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "Les actions japonaises reculent avant la décision de la Réserve fédérale américaine",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYUozWU9paHppOXh4ejZRTjd0a3RzMjRDYU9qOG9nTE80X1pod0NLNUMxajVRYkJlenpsXzhWWGI3TUY4LWFDMXdWQjBNNzdSYTFDNHYtZ1djd3V3YkpUMFNITmxnelJYYjU5aEU0WXl6MjRJSVJ5X0lJNFNNbTBuSnpndzRqaEVtTEFReDJ5d3U0WW96bVdHRW5XLWZhWU9FYkdFQ3YySHRqWktoTThQS2xYOHdOWmNqMTg0bkxCeDlGcjJXSGl2Uk5CcHFwYmlOWWxEMUs5bkc3WFMzdjdIZjVhd3Vwbkc3Ti1oX1AtTXo?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbG1zLXdPZDVUWDh2dnN4M1duZWJOTFgwQm9ENExIcEtOcEdyNW9GUEJybVkwMkhNWUtjRnRNOWxyZEhzMlZjU2JTREJFVHU1ZnVTZWk1VXdaRlQ4dW1NVGUzSjI5dFlUUXd2S2NJYk1GTXlIN3hac09IV2FMa2cwajBzNVE4OWx3dDJHUWhPWGZTd1VKdkRMZU5zSXRUZTloMTZiSjZVLTdSaEJ1cHBGaDFyT3h4X3BRd2wzWUhraTFQZXJodDZWNU5ya0JrSE9MMnMtR0dFdjNnRXM?oc=5",
    "z": "japon"
   },
   {
-   "t": "Un piratage fait capoter l’IPO de l’année au Japon",
-   "s": "L'Echo",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamxtR1NPUHRmTnNmbkZPTTRfNlJvdnhNS19MbTJ6cWJRLTBETWFSZnBNbVEzV2hTVnRRc0M3X2JtM3dxa05hT3A0TEk1bzJUZ29YM1lrb1Bxb2ZaRWVYTmtOVE1QOWZwMy1iSEpQbVNEdy1EZko3MVJPTmp4QWNGS2gzanFaMFZWZ0JCSUhXRmM0R2tIVDBnTUNMa1A3NS1ObHEtc0lhTWNrRUxNdjZoSkVwMTVyQmNqc1M4c3MxUnpWYmZBbEVqNQ?oc=5",
-   "z": "japon"
-  },
-  {
-   "t": "Le yuan chinois recule avant la décision de la Réserve fédérale américaine (Fed), malgré un excédent commercial record",
+   "t": "Les actions hongkongaises ouvrent en baisse avant la décision de la Réserve fédérale sur les taux",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQmt5VFMxR0xmUjdwX3hHQXhxY3hueDhYVmlCSzY3cUNxRHBqTnJmZjBPOV9NNC1lalI2QjRJT1h5R0twTk82SWlLdXAyYkFidklRYXM4ekh0QnpBOTU0YjREMVZLWkVUR0t6bmtkVWxoak1ob2d4a3pMSWtKdGJVbUZkR2ltUkxES09JallPSVZETUVxMHQzdGd3RW82UEFWVThzWm5qZ3g5RGI4Z212X0YwekF5OV90clA1SUhScnlfWXVRaUN3ZUJPZkUyLXp3NjdXWHJqOWtoamtFb1ozejVqVi1na250ZjBvNmR3?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRG5KQUJlOE9lZGNCNHpWdGdEM3pmbXExOEhTU2tfaVhCYzVaeG5nanZRenJ3WU54MFVmeHJRM1BNZXU0Qm1MN1pXR0FVeVdfbnZ1S1U2RW43SU5uRzVfcDI1bzI1U2Y1TGQtZ2pWdlpsUW5XZnQwaVdFX0gtaEFHaENheWtLMDNvWDc3RmRQcDlIdVRhZlBuUlVCVzhHRlhEVEtMQ0FMMjYzbmYyYm5DOUhoTk82MldjTUo1SE1Cay1tWTg4QkVwQnpWb2wwN2lUOXhfdWRRYTJVRVctUVp5VXhkZGozQk9mVTRZYUZ3?oc=5",
    "z": "emergents"
   },
   {
-   "t": "Les actions hongkongaises ouvrent en hausse malgré la chute des valeurs technologiques à Wall Street",
+   "t": "L’inflation en Chine ralentit en novembre, les prix à la production aussi",
+   "s": "Investing.com France",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazhGMG9ybDhXbFF1VFp0Ti1mNDlpX1doRDJOUmI5ZGtJTEJBMXpHOFJjS3NweDJCcTBjZ3lWM0lFVnJYT0hwNDBfZkZvYUJ2MTdhQWxraTFHZEpGbXByT29lU2UyWVdMcVJTbjdGWlJzY0d2b1o4bE51eVV6T202ZS1xZjFFcVlReFdyeHZ1NEdjS2NlZGFMSXBkRWpBX1VVX0RKNUFiemZkOTZwODBMTURFVk1JUDlibGV2WUpjVTZKSnRYOGFQRQ?oc=5",
+   "z": "emergents"
+  },
+  {
+   "t": "Les portefeuilles des marchés émergents ont accusé des sorties de 22,8 milliards de dollars en novembre, la cession des valeurs liées à l’IA accentuant la pression",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRlVnN1JqQVd2X2pvR3dxNG5VVW0xdERKTm5YWEtveHd5bVlZSjNDS0tNaHlaSEhHbXZqNzk1WDFqYTZIRlJFZndhd3BoWWJ1TXBGc0JwaWxiWXlRODZnQ1Z6aFN1LWFEM0dVLWMyRHdxYVh4a0FYZ3NsX2dGU3dNMnNwcEd4RW1laXRfcVJJWGUtVGduX2JUMWFnQzVqMGp3MWhBclBnczc0M3U1TGRfWFlqb0FtZXAwTTktTWdoYy1fLTBiTC04ZXFXb3hPbFliZXRRUVU4NTBQa2lZYlJjQkZnSkJwNF95aHdPdDNpTDQ4UQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWEVGV2I4ai16OTlGcGMwNnR1Y0NuejZhT1RudGN4dGM5UjJWanMwTWZPbDU1eHJEbDNGb0pXZnNtRTkxajFtQ2VhNHZQcXNsZjVVUGtkcm1PVmVtYmVQQ3JrbXFIalZNNzBSY3F2U01GZmt4WDVPUDE0WEplNUM0ZzVoRGZPSHlUclNfek5PUm93RzQwaS1FWVdmQnBQbXZ2NGNrNUc5Q19qUGY2eHlReWxBZVZPNkFhSVNYNk1lcC16TU1KT1JUbWpYUjhoZTZoLXF5b0ZxUWg1TndMalJsOW9ISjRRaGdVaFhZUjd5alRwdw?oc=5",
+   "z": "emergents"
+  },
+  {
+   "t": "Les devises des marchés émergents stagnent avant la décision de la Fed sur les taux",
+   "s": "Zonebourse Suisse",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV28tdHRxYkRzd1ZqNFdyMjRXVFJUTnU1TWRfTXNzZ1A4WjFIUFltcXJCTDMyczMzemEwbjZjcjRJQmFXdHprZjIzUVlRMWlmM0tyamxfSUVyRHRCZUhhZzlSYmx2R3puR2lrRkZvT1hhNFc2Ulo2cFNaUkNSRGV6T25oRW9pazl4Yy1oOC1NNVRDVm9qRXF3c000bFJXU1h1a0g3RU1mSG1BN1pSWGFlRkNFM3lBVC1jcXNCZksxMlVzQ0FQRFhCY0xWa1JoRzRCUXUzT3BOUTRmdW8?oc=5",
    "z": "emergents"
   }
  ],
- "lesson": "Le mot du jour : la gouvernance d'entreprise. C'est l'ensemble des règles qui garantissent qu'une entreprise est bien dirigée et que ses comptes sont fiables. Quand Nvidia a reconnu des faiblesses dans ses contrôles internes, son action a chuté, même si ses ventes restent solides : les investisseurs détestent le doute sur la fiabilité des chiffres. Avec un ETF, ce risque propre à une seule entreprise est dilué parmi des centaines d'autres."
+ "lesson": "Le mot du jour : le « dot plot ». C'est un graphique publié par la Fed où chacun de ses dirigeants place un point indiquant le niveau de taux qu'il juge approprié pour les années à venir. Les marchés le scrutent parfois plus que la décision elle-même, car il donne une idée de la direction future des taux. Ce soir, la hausse est attendue : c'est surtout ce graphique qui pourrait surprendre, dans un sens ou dans l'autre."
 }
