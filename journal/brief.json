@@ -1,105 +1,98 @@
 {
  "v": 1,
- "date": "2026-12-15",
- "at": "2026-12-15T07:55+01:00",
- "title": "La tech américaine rechute, les banques centrales au menu",
- "mood": "prudent, nerveux",
+ "auto": true,
+ "date": "2026-12-16",
+ "at": "2026-12-16T03:59+01:00",
+ "title": "Les marchés reculent, Tokyo en tête",
+ "mood": "tendu",
  "summary": [
-  "Wall Street a encore reculé lundi : le S&P 500 perd 1,2 % et le Nasdaq 1,2 %, après une semaine déjà difficile (plus de −3 % pour le S&P 500). Les valeurs des puces et de l'IA ont de nouveau pesé (Nvidia −3 %, Intel −5 %), sur fond de craintes de nouvelles hausses de taux après celle de la Fed la semaine dernière. Bonne nouvelle en fin de soirée : Oracle a publié des résultats meilleurs que prévu, et son action montait d'environ 5 % après la clôture.",
-  "L'Europe a mieux résisté : le CAC 40 cède 0,2 % (8 216 points) et le Stoxx 600 0,2 %. Ce matin, Tokyo recule (Nikkei −0,8 %), toujours freiné par la tech, alors que la Banque du Japon devrait relever ses taux vendredi. L'indice de la peur (VIX) remonte à 24,6 (+5,8 %), signe d'une nervosité nettement au-dessus de la normale.",
-  "Côté refuges et matières premières : l'or progresse (+0,7 %, environ 3 715 $ l'once), le pétrole Brent reste stable autour de 84 $, et le bitcoin chute encore (−4,7 %, autour de 42 000 €). L'euro recule face au dollar (1 € = 1,074 $), ce qui gonfle légèrement en euros la valeur des actions américaines."
+  "À la dernière séance, la Bourse de Paris a fini en nette baisse (−1,1 %, 8 124 points) et l'ensemble de l'Europe (Stoxx 600) en nette baisse (−1,2 %).",
+  "À Wall Street, le S&P 500 termine en nette baisse (−1,3 %) et le Nasdaq en baisse (−0,9 %). Ce matin, la Bourse de Tokyo (Nikkei) est en nette baisse (−2,0 %).",
+  "Côté matières premières et devises : le pétrole Brent recule de 2,9 % (≈ 82 $), l'indice de la peur (VIX) est à 25,4 : les marchés sont nerveux."
  ],
- "forYou": "Les ETF Nasdaq-100 et Monde, très exposés à la tech américaine, traversent une passe agitée : ce genre de baisse de quelques pour cent fait partie de la vie normale des marchés. En investissant chaque mois, tu achètes simplement plus de parts quand les prix baissent, ce qui lisse ton prix moyen sur la durée. Cette semaine chargée en banques centrales peut faire bouger les cours, mais elle ne change rien à une stratégie de long terme.",
+ "forYou": "Petite baisse : rien d'alarmant pour un investissement sur 10 ans et plus. Ton DCA achètera simplement un peu moins cher : ne change rien.",
  "zones": {
-  "monde": "Les marchés mondiaux restent sous pression, tirés vers le bas par la tech américaine et la perspective de taux d'intérêt plus élevés un peu partout.",
-  "us": "Deuxième semaine de repli pour Wall Street (S&P 500 −1,2 %, Nasdaq −1,2 % lundi), plombée par les semi-conducteurs ; les bons résultats d'Oracle pourraient offrir un peu de répit aujourd'hui.",
-  "europe": "Paris et l'Europe limitent les dégâts (−0,2 %) ; tous les regards se tournent vers la BCE, qui pourrait relever ses taux jeudi.",
-  "japon": "Le Nikkei recule de 0,8 % ce matin malgré une confiance des grandes entreprises au plus haut depuis 35 ans ; la Banque du Japon devrait relever ses taux vendredi.",
-  "emergents": "Les émergents reculent nettement (EEM −1,5 %), pénalisés par le dollar fort et les sorties de capitaux étrangers de plusieurs pays d'Asie."
+  "monde": "Le MSCI World suit surtout Wall Street (environ 70 % d'actions américaines) : S&P 500 −1,3 %, euro/dollar +0,0 %.",
+  "us": "S&P 500 −1,3 %, Nasdaq −0,9 % : ton Nasdaq-100 suit surtout les géants de la tech.",
+  "europe": "Stoxx 600 −1,2 %, CAC 40 −1,1 %.",
+  "japon": "Nikkei −2,0 % à la Bourse de Tokyo.",
+  "emergents": "Indice des pays émergents (EEM, en dollars) −3,0 %."
  },
  "markets": [
   {
    "k": "^FCHI",
    "n": "CAC 40",
-   "v": 8216.08,
-   "ch": -0.00173
+   "v": 8124.02,
+   "ch": -0.0112
   },
   {
    "k": "^STOXX",
    "n": "Stoxx 600",
-   "v": 642.16,
-   "ch": -0.00235
+   "v": 634.71,
+   "ch": -0.0116
   },
   {
    "k": "^GSPC",
    "n": "S&P 500",
-   "v": 6984.58,
-   "ch": -0.01155
+   "v": 6893.46,
+   "ch": -0.01305
   },
   {
    "k": "^IXIC",
    "n": "Nasdaq",
-   "v": 23308.75,
-   "ch": -0.01184
+   "v": 23106.428,
+   "ch": -0.00868
   },
   {
    "k": "^N225",
    "n": "Nikkei 225",
-   "v": 58190.52,
-   "ch": -0.0084
+   "v": 57484.78,
+   "ch": -0.02043
   },
   {
    "k": "EEM",
    "n": "Émergents (EEM)",
-   "v": 56.46,
-   "ch": -0.01466
+   "v": 54.79,
+   "ch": -0.02958
   },
   {
    "k": "EURUSD=X",
    "n": "Euro / dollar",
-   "v": 1.0741,
-   "ch": -0.00407
+   "v": 1.0748,
+   "ch": 0.00045
   },
   {
    "k": "^TNX",
    "n": "Taux US à 10 ans",
-   "v": 4.859,
-   "ch": -0.00491
+   "v": 4.839,
+   "ch": -0.00412
   },
   {
    "k": "^VIX",
    "n": "Indice de la peur (VIX)",
-   "v": 24.61,
-   "ch": 0.05849
+   "v": 25.4,
+   "ch": 0.0321
   },
   {
    "k": "GC=F",
    "n": "Or",
-   "v": 3715.4,
-   "ch": 0.00699
+   "v": 3702.0,
+   "ch": 0.00336
   },
   {
    "k": "BZ=F",
    "n": "Pétrole (Brent)",
-   "v": 84.47,
-   "ch": -0.00366
+   "v": 82.33,
+   "ch": -0.0289
   },
   {
    "k": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 42035.31,
-   "ch": -0.04731
+   "v": 41699.15,
+   "ch": -0.01969
   }
  ],
  "agenda": [
-  {
-   "d": "2026-12-15",
-   "h": "14:30",
-   "t": "Prix à la production aux États-Unis (PPI, novembre)",
-   "z": "us",
-   "level": 2,
-   "impact": "Un indicateur avancé de l'inflation : un chiffre élevé renforcerait la crainte de nouvelles hausses de taux de la Fed, mauvais pour le Nasdaq."
-  },
   {
    "d": "2026-12-16",
    "h": "10:00",
@@ -155,129 +148,147 @@
    "z": "monde",
    "level": 1,
    "impact": "Volumes faibles pendant les fêtes : les mouvements peuvent être plus brusques sans signifier grand-chose."
+  },
+  {
+   "d": "2027-01-01",
+   "h": "14:30",
+   "t": "Emploi américain (chiffres du mois)",
+   "z": "us",
+   "level": 2,
+   "impact": "Date habituelle (1er vendredi du mois), à confirmer. Un emploi trop fort fait craindre des taux élevés plus longtemps."
+  }
+ ],
+ "reads": [
+  {
+   "t": "Point marchés-Wall Street termine en nette baisse malgré Oracle",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX09Ndmg0ZnRRLUpGMWh2aDhPWGZlYnJrdFFGR1BqX05nd0FWMXU4QW92SWJoaEl6SER5MGpYNFptN09ZOV9DTkpIS0QxcnhONkRDZXM2UC1jQVQ0Q2I5TWd6Ynk0Vk02NGVrYl9od21sVzZMWExpU0pmbS1xQWRPWFJIVDVqOVJiaWZNY3R4Vk9QMDhxLVpZZXVhTmJiYkFuWVN6OWViZEtkUWg4aWRheURNZk16RnlrblBubERoUGlQZw?oc=5"
+  },
+  {
+   "t": "Les bourses en direct | Wall Street clôture en nette baisse, Oracle fait exception",
+   "s": "L'Echo",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzhEVDI4UlRMbkUxSWM5RnNWRi1LTnpMeFBsc19WUHBhTFN6YnR1XzFlQzlLMElqUlZ4UERQRjVmNndOcmxtdnd0dS1PQldUbWJ0NjkyV1VxODlYU1Itc0lDdVZUMU9DMDVNRnhqRW5JNW14YlZZNXhUdGRWU2tNZGE2Umpub1lfd3p2Q2JUeVJ1QTdLV0ZYYlFEbDlmT1N1OHgyUEgxMTE0Y2ZUOG5QSFNINHQyQjIwdzZhX1JjcGVfY2J6aWRuSlotRUR1NE54anc?oc=5"
+  },
+  {
+   "t": "Point marchés-L'Europe finit dans le rouge dans un contexte d'aversion au risque",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmJkQ3E1MW9CU2pqZjR1NVZoM0hJcGhET0JBd0pOZDMxOTF4SHE5NkFEWHI2aFk2RHdyY3N5NWI2RzFVMUFQSkJFcHNwbVQyem9MQmNUY1pNZGpkOTJFVExxV2FTRXpzbnlYeXpTYmJiVXVVM0c5Qk1NQ1Bjc3NiN2d1aVJLT0JIcmJwQjJKeElXbmpObllUXzZUYWZxSERaR242U2dkNnNTYnh3bkh6VUl5Q3dLcVFGX1p1Z2NRRjRlLUlDcmQ1RTVsekhZbklHc21fWDdtUTg?oc=5"
+  },
+  {
+   "t": "Présidentielle : ce qu'il faut savoir du regroupement familial, cible désignée du centre et de la droite",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNektuMnM1QmhuUGFCNG1uS1FsSmgzUUs0b1Q4WmhEQndSMmdtZEhBOGRlRmVrZVJzT1RROFBFc2Jxd21iVFFuYnZ1Yk44WVNuVEROeGxuZ3ZPc0U5eGxqcGp3eFpzSFFNNER4d2k0VkVGRGgxZE1CUmp6MW41cUg3cUtENjB6WjNiaGRuSTR1dzFXeEVtM04tY3VyMXptV085YURGUzB1Zm5IMUFNR01NNWkzZ1BNTTd5dGtnYkpoWVFMY25kS2R0WnhaRFVveGZQYmVUcFZUT0tQcHh5YkdoTllpZmo1MjVseFQ2NzMzUUNQeG83dWp0cFdNSENYRjV2b0VOS0thbkZxeUdBNmwtUV9BRVFFQWVwYUF3M0NB0gGjAkFVX3lxTE80TVp6Y2xEenVRWnRrZFF0Qkp3QU1mclpZdHBMUjVjRjNSREFjV3RxY1A4eHhFTjdiTVdHci1oY0xMMmFtVHdrbTZGNzRFdXJHN0tXYXdWYU9ld0lUOV9uYzl1UVdWOUR3MHVaeWlwOWgwc2xPbTJ4ekhCOXJXV2liWTllcmk5TFpDWlBfdE1LY2UwV3hmRHlfOW9UaTJfVTUwM1pvbTduSVdWNnR4X1NEWElveklDRnE5RzVma2VOelB5a1drdGVKRURPNElabmxRX2xUM1pIN0F6RlRBdENGaWRUSEFTWHUzYzhqd1ZqXzgtMThkUEZkRkNZcTB4R2pvamw5a3c5b050ay11cUlRSXpQLXNQenlzb3RGWXU2cThzYw?oc=5"
+  },
+  {
+   "t": "Le Cac 40 ancré dans le rouge après de nouveaux chiffres inquiétants sur le plan de l'inflation aux Etats-Unis mais Oracle va soutenir le Nasdaq en ouverture",
+   "s": "Les Echos",
+   "u": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNVWNRY2NlZ0VTZUxZcEkxTV9jRmY2c3poemxWY3RkT3Y3d0ZTZUY3Sm05ZGhwVTFvZG1Td0ZPU0I2YlFIUmZFWFI5TGZ2YWhySTY2aUh2UVlzTGRyazhEVTJsVzdDdm1lYTBzSDdvNTkwUzkyU1lDSU1xcElSa2p4dGNnVzhSVzNmYmQxcmk0ZDVpQU1lRV95SkYxN25KTEY1SFJvOE5OZDNzeVpxWkFsVWp5ZW1QdUlOZHFJc2tmeUdlN2RGZVJMRkdYdEFCV3hIYmhza0VrS0JQX24xSkc0TmNyRVJzaXhicWdWT1o1d3RSaFdHcEh1X2x2NExidDNSeUVYNU5MUDBSeF9TMXpqZmc1ZGFUZ05RWDNIaWU1UGZQekJ1VXhFQ0NrTjdfcTdPcnJIQ0hTUVY3bzdxTlNSTS1kVGFBODF2MzNV?oc=5"
   }
  ],
  "headlines": [
   {
-   "t": "Oracle dépasse les attentes à Wall Street, croissance de 80% dans le cloud !",
-   "s": "Boursier.com",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUZCd25iSS0xa2ZpUVJRemNJS05FVXVjWUtmRV96VENFcmp0OVNBSi10ZlFfNENiR1VGTTRHYVlYbEFWcWJvcHhSNV9FT2pUcVFaN0VnWjdIdF83Z1pDNVFPUnhCZ3pnOUxWWWFYTlAxcTBpa2RQdlg1TTZSbEtZaE94VGoyVXg3emxGQUh4dUNpeDFoRFZWNHJXNVdud1E2blplU00tUkttOXhzSFlBZ2ZRN2tlTmhMVGt2WGdOWmg1TXd1d3hmYXVOalYtb28?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "Point marchés-Wall Street termine en baisse, les semi-conducteurs et l'IA pèsent encore",
+   "t": "Point marchés-Wall Street termine en nette baisse malgré Oracle",
    "s": "Zonebourse",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQalNzenZBOEVtT3pqOW9qYXAwd09HbFczazhxeXdrZ1d6d2lsYUYzQ0tYWWZfUnRvN05vRTN4XzNLTHl3OU4xU21RMWEyZ2diUHhsU2MyOVRVbG5YN0c5blczMlBMWnotWlpkLXF1Q2QyOUpnX3dtU1RraTRGMGlQWmZDZEhMZk5OOHNDNlp2THZWdVNHaFMwZkEyalRmenpiUXg0a29aVGp4MFFWYl92NFUyODI1OTh3VFZWSnp4cExpOThfSHBRb1dhNjRRLUtjTDRtZWJfUnpDQjN6dU1vbQ?oc=5",
-   "z": "us"
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX09Ndmg0ZnRRLUpGMWh2aDhPWGZlYnJrdFFGR1BqX05nd0FWMXU4QW92SWJoaEl6SER5MGpYNFptN09ZOV9DTkpIS0QxcnhONkRDZXM2UC1jQVQ0Q2I5TWd6Ynk0Vk02NGVrYl9od21sVzZMWExpU0pmbS1xQWRPWFJIVDVqOVJiaWZNY3R4Vk9QMDhxLVpZZXVhTmJiYkFuWVN6OWViZEtkUWg4aWRheURNZk16RnlrblBubERoUGlQZw?oc=5"
   },
   {
-   "t": "Wall Street manque son rebond, la tech sous pression avant les résultats d'Oracle",
-   "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkVtZWtLVU9qbmxFU0FGNFhYMC15QU1wSDlXekZhaFp0YTIwQUJQMHJsWnZ6QzdJenJVOVgya2N4andLRF9EWFpwNWs4V0dwSmVFcUFZNFlOQzFwTTdaTVBQd25pVTdWWGJjVDd1MzMzdWZySW9mb25YU0hUcjg3N19sNDVYV0RlNTlvTEtfYVlPTFNOZ3ctOHZsaUt5eXY5TFZZZXFsdEhEWkU5bjM2c2I5dnY5cGJHbGlXREQ4bXJKeVJMUS02WTd2TFRpTGN1VDNkSVIxcw?oc=5",
-   "z": "us"
+   "t": "Les bourses en direct | Wall Street clôture en nette baisse, Oracle fait exception",
+   "s": "L'Echo",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzhEVDI4UlRMbkUxSWM5RnNWRi1LTnpMeFBsc19WUHBhTFN6YnR1XzFlQzlLMElqUlZ4UERQRjVmNndOcmxtdnd0dS1PQldUbWJ0NjkyV1VxODlYU1Itc0lDdVZUMU9DMDVNRnhqRW5JNW14YlZZNXhUdGRWU2tNZGE2Umpub1lfd3p2Q2JUeVJ1QTdLV0ZYYlFEbDlmT1N1OHgyUEgxMTE0Y2ZUOG5QSFNINHQyQjIwdzZhX1JjcGVfY2J6aWRuSlotRUR1NE54anc?oc=5"
   },
   {
-   "t": "Le 10-Q retardé de Nvidia suit les dépôts tardifs de Super Micro et Olenox.",
-   "s": "fr.qz.com",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWZlSUxlOFRVZ2RPX1ZzWVV4a3pCZ2xtTmJUSUxWc3BTdWVMQjEzcjRMMXkwX0FZOHl1TEhIZ3JIT3cyWTNBMEYxSTBBdlZkeHBDRnZCNk1fRnBYTWJxa0dOeFVoR1RpaDhldVZDYkpGM0tHYm5MeEZ4UkdqelZJRHdXQjVwYzhCZkxTYnFvdjNaNjFFSEZ1UjV2MWctZw?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "Le Nasdaq ajoute Anthropic, GM, Hilton à l'indice Nasdaq-100 le 21 décembre.",
-   "s": "fr.qz.com",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLSXRoU1BIVlBJM2VWcXdYdTV6MEw0c3JZSzh0WTA0VVRMb2hMZWdEdklNZmNaRGVtdUlJVEFpVVRNU0hNN3VLX0ZwWm9hVmZ4d19EOFlONGlSbE9QbUYtUVhuNFdON0JEQ0M3WUxB?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "Actualité crypto : VIX à 25, Wall Street et bitcoin reculent",
-   "s": "CryptoTicker.io",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZHdmcU5vd1VvTXBIaGdCbDV1b1BKTTRjd0V5Qk5TdE1Lbk42aVgzZk5nb3hOdkYxUlNYblZtN05uZVRzMElsWUtFZlhQOVFRaUNUSmVlQTFyS1NtOEpOenFuRmY3YUdrOERfb3ZaRVo2cFJZejdvaGtPdXQzcVVFUUZXUEI?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "Le président de la Réserve fédérale de Saint-Louis, Musalem : pour ramener l'inflation à 2 %, nous aurons besoin de « p…",
-   "s": "深潮TechFlow",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlVtV1hfMUplRl92d21BMmdPWm5iU1NqcnlILS13S3hFdjlPaWlGakhONmtid2FGYWVhLV9VekUyTXpRaUpiTFNDTHVfOTBpbUFlYjhJSUM2WkV3OVpWQS1yY1dyUnJ0UVVSdW0wMzlENS1ITHdnWktSZjNBMi1oMDhLbVl3X1lGOWtpUmZmQjlDemM3ZjFua1hocVh0SXI5b0J3OW5GYmY4ejJwMncyWGh4WFpWb1pp?oc=5",
-   "z": "us"
-  },
-  {
-   "t": "L’or progresse légèrement, l’inflation américaine au centre de l’attention",
-   "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVi0tWmMyME92Zms3d1hUb3hOQnlZa1UwMmxUam5JZXdvMUMyTXh0OUhJYnI4TGpvRGZMRjlXVWZZZllOcFc3cjU2UHRrektoOHE0WjNueTFDUEtSWjFkWk4xYndfR05PaTR3dVhUTEJLb1UwS003cWltLXhHWDAwWHFPT2dvMnp5ZmhNZUtZTGxKOFFlTUJNREFhR1FkMU9Oalg3N1JwOXZfb1loZXktNy1NaUMwTlBSdFN0Q1dmVkVobG9KUnpGbWFzRUhlczBtQ3c?oc=5",
-   "z": "monde"
-  },
-  {
-   "t": "La BCE se prépare à l’un de ses derniers tours de vis",
-   "s": "L'Agefi",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTVyQTlYcjBLLXJHZnU2Z2R0TnRTLU1SUGpISDF3WEdEMEVGQV9OU0Q4WkpUSE4yQkljOXFwdHFxWGdVN0p5NFphTlA5VEFKQnRneEdUeFBzc1VKVWJGWUdrb25pVS1RZWlPdzJTR1hwUlkwWTZqd2hwclZlUUtWempjbm9jenUwLWxjRmJvYmxKNmNSTFdjelFuaw?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "L’euro se dirige vers un quatrième mois de baisse, que la BCE relève ses taux ou non",
-   "s": "www.tmgm.com",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdmpTdnVOYVpsVS04RHdhNXRUYm5hT2JEQWFkaGZJTXduZHFWVnR1RjV3b1FQMmZtWGh1WkJJLUJRalVsQzVoT3YydjhPUlNhUjhmVEU5bnBOUk9tRE8tMjZwTmtqSjVkUWxCQVdHNDZ3bngtUzMtZHJnQXVHTC1IZ3hzcV9NY2tWU2xoZV94RVpCNG9qbnBXdTBZdmExRTNBSFRzaUR4d095U2JBUGRrVS0yckx2R2JYcHA2bV8zUjdjUQ?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "CAC 40 : Paris limite les dégâts",
-   "s": "Bourse Direct",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaFpyRlc2UW9zX3hjN3ZGbkU4ZWs2OHRMei1vbzQ3UXVHME85UXd6WG9RNTE3NHVGbnhlcUVILW4xRzV4NmpjTzNTNnRVWUo4SnBiVXhVTU9jekFHOXNfU0o4RmRQRGk5MTdQVTRfSFZCaE5ucHFkV0k4c096NFFqR2I2b3piVnlGWmFicDd5Rm93d25JMEZ0OXI5LTFwUjYwcnpfUi1sZlBHRHl2N2h2ZFJ0RXBRYmlaRnVidEZ2aDJCc0FHdUFHX1Z4dlJadTZiNnBab0UxYl9vX3c?oc=5",
-   "z": "europe"
-  },
-  {
-   "t": "La Banque du Japon s’apprête à relever ses taux à leur plus haut niveau depuis 31 ans et à signaler que d’autres hausses sont à venir",
-   "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcm05OWo1clNqbXdDeVYxU2E2Szg2dzBHdFVQUFczM09DcDhDMW9jb3ZyY1JIX21QSThweXcycG1PMHlFUU10RVdEQ1lVM1JVdGxLdDNBeTlFTC1yd0JDUEVrdFpyeWxDcUNuQzNTYlhObmprTFE2dmUxcXhicjhjOFM5enZ0eFNkeFJ1N2VsZmZIQnZQUE1xV1B2X0xBY09XVkVodl9RZ0ZhVExvS21TUk50RlctT3l6UnE0eklqekkyYlE1RTRlTzlmenRDbjYyOWlxaFB1M1ZZalNUa2FUZXgyMXJkSjhPRkxCZ3RuVDA?oc=5",
-   "z": "japon"
-  },
-  {
-   "t": "La confiance des entreprises japonaises atteint son plus haut niveau en 35 ans.",
-   "s": "Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vU3RJdUhuM0RMTWJvRTg5cEt4N3F2VXVyQWtObmxqSlpxb1dsZ2J3eGFsVm13ZTNObkZTOXVuMjZwZGdmeEsyMkxVb0NVa3pRN3ZKMk14WUI2blZnbUxvdVhOel9jNk9FS0UzV05mQndtblhMejhxaHdQdlJNWG8?oc=5",
-   "z": "japon"
-  },
-  {
-   "t": "Le Nikkei japonais recule, les inquiétudes liées à l’intelligence artificielle pesant sur les valeurs technologiques",
-   "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdkNHY2k1QVhkbU13b094SFdOYVdqdW5zUzdnOWo4OVBWcG8xNnpVdzRXdjgxRGttZ1BFa1V5dXZhbjRVZl9yLWpVMVVBSG8wUWR4LVl0andCTFRMZzRReGQyVkJGWUlBeE9GYWVEZXhzRmxnamtadFBoRHdWN3hILVMxclJLZjRpZlhtYmNXcGpTZTFfdWYxU0tTVFRHM0IxanpDUXAzWVU1VkliNFdvN3E4bnNPSjgxYXBvWm1rWlo2YUQtVzJxdDA0WXFUUDJTVTRUSkVQc212NmwxTDIyQjdBd2FmcWhZQmVSOUllZw?oc=5",
-   "z": "japon"
-  },
-  {
-   "t": "SK Hynix prévoit de construire sa première usine de fabrication de puces au Japon, dans la préfecture de Miyagi, avec un investissement de plusieurs centaines de milliards de yens, selon Nikkei",
+   "t": "Point marchés-L'Europe finit dans le rouge dans un contexte d'aversion au risque",
    "s": "Zonebourse",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNFhsRWVzUHVaMmtibTdFbE9Wckh2MUlCZDBhYldTQWxjMThYNmQwenA4ZE9KSVRBT1dtTC1ITFVyZ0xRVklHVzhkNV90NGV4T0h6VVYyS28xSUJpcURZS0k3Wmd6RWFiVWplWTBVX3hiemhWTFlGc2JVODQ5SmszU29RVHkxbTBId1JVQlYzUkIzazRVcDJLUkEtYTJVazZUMWplUUpyeUhDNWRRaTZla24zVFVFcFp0RURVWTFTT2t4bG5fQ2EyaUxtLTlMc0s0R3hNQlljb2lRQ2VySS14TUVZZW8yT2lrc2NWakQtTDhldw?oc=5",
-   "z": "japon"
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmJkQ3E1MW9CU2pqZjR1NVZoM0hJcGhET0JBd0pOZDMxOTF4SHE5NkFEWHI2aFk2RHdyY3N5NWI2RzFVMUFQSkJFcHNwbVQyem9MQmNUY1pNZGpkOTJFVExxV2FTRXpzbnlYeXpTYmJiVXVVM0c5Qk1NQ1Bjc3NiN2d1aVJLT0JIcmJwQjJKeElXbmpObllUXzZUYWZxSERaR242U2dkNnNTYnh3bkh6VUl5Q3dLcVFGX1p1Z2NRRjRlLUlDcmQ1RTVsekhZbklHc21fWDdtUTg?oc=5"
   },
   {
-   "t": "MARCHÉS ÉMERGENTS-Marchés des changes et Bourses d'Amérique latine en recul avant des décisions clés de politi",
+   "t": "Présidentielle : ce qu'il faut savoir du regroupement familial, cible désignée du centre et de la droite",
    "s": "Boursorama",
-   "u": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQM1lqUllobDkwRnYycUZVaElUbks2blluT3V6Y0Z1UkhBSC04Z2tXTVBHUWN2NWppbmhvSlR5X3c4andGU0VQSUYtZG1udlFwdWhOcXRLZHQ5cFhLbXpUM2xUd25SVXkyWkc2OUJ2YVg1N0dOOFN2WWpId0xSTmhSV0NIc1U0dV9fVDdJVDFWRVBEM3NycjNSb1pMNEFVMlNDZWtHbDJPbHJOektyM0paMldfMWxYbTl4aXhpRDdMeTVvdG9Cd2xtcmpBMTVQaGtPQ3ExZDZMOW5jb1djaGpDcGRSOXNCTE9DTUVFV3czanRUbUJNLWdMRnpSWWlxRTdiYlA4akZoNnpWOURIWmZCVUNaV0tJejdlWlNOemk3TmNRbENRX1J4Z28tTFRnNUFzNXQ4ZWZ5SEllZ2c4b05TcHNJb1pZT2w0eHAwc21JUlJDNmF3d1pXRWk5M2vSAeICQVVfeXFMT0N3c2tOQm9qR212ckdPeWxwRmFIU1UwSzFpUnU3V2p2RkpxdVlTRzRFanN5UmZBOHhkdGd0Q21Ic1F5WTFfYnVsRmZSa2hxLW5XZ1hlMkdkZmtLYW5WNHpFVTJKWEZLcEJYWnlVRk5lMmluUmkwaXpMZ1Uya3psY2xUa2dQRFdZY3NNWU9sQVY3NS1EYWQxa1ZsOXFmNXl5RS1INjBjX1RRV3RDa2QzeTgyUi1HVmd2bFFHOE85U09xZW8tSkpKWXFZUFBVZklpRC1KR3NuaUpNT1UtQ2NzRVdJUXhiMThnVGxjNzdBNy16S0g2dzRYclhPYXlTeGNIcF9MU2VyTnE2NHV6TGF6WkxYcmVQaGZmWl9uQXEwbU90ZVA4OE5vY2RtUjJkbTN0NnNySjZqSVA0dHo4S2dGT2VBWWNxdjhUVUpQbk9QODJKcHoyblZqRy1ETzZDX0NwYWF3?oc=5",
-   "z": "emergents"
+   "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNektuMnM1QmhuUGFCNG1uS1FsSmgzUUs0b1Q4WmhEQndSMmdtZEhBOGRlRmVrZVJzT1RROFBFc2Jxd21iVFFuYnZ1Yk44WVNuVEROeGxuZ3ZPc0U5eGxqcGp3eFpzSFFNNER4d2k0VkVGRGgxZE1CUmp6MW41cUg3cUtENjB6WjNiaGRuSTR1dzFXeEVtM04tY3VyMXptV085YURGUzB1Zm5IMUFNR01NNWkzZ1BNTTd5dGtnYkpoWVFMY25kS2R0WnhaRFVveGZQYmVUcFZUT0tQcHh5YkdoTllpZmo1MjVseFQ2NzMzUUNQeG83dWp0cFdNSENYRjV2b0VOS0thbkZxeUdBNmwtUV9BRVFFQWVwYUF3M0NB0gGjAkFVX3lxTE80TVp6Y2xEenVRWnRrZFF0Qkp3QU1mclpZdHBMUjVjRjNSREFjV3RxY1A4eHhFTjdiTVdHci1oY0xMMmFtVHdrbTZGNzRFdXJHN0tXYXdWYU9ld0lUOV9uYzl1UVdWOUR3MHVaeWlwOWgwc2xPbTJ4ekhCOXJXV2liWTllcmk5TFpDWlBfdE1LY2UwV3hmRHlfOW9UaTJfVTUwM1pvbTduSVdWNnR4X1NEWElveklDRnE5RzVma2VOelB5a1drdGVKRURPNElabmxRX2xUM1pIN0F6RlRBdENGaWRUSEFTWHUzYzhqd1ZqXzgtMThkUEZkRkNZcTB4R2pvamw5a3c5b050ay11cUlRSXpQLXNQenlzb3RGWXU2cThzYw?oc=5"
   },
   {
-   "t": "Rencontre avec Trump au G20, Prabowo évoque l'exode des capitaux étrangers de Rp1 500 trillions",
-   "s": "IDNFinancials",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbDc3T21zcmRCY0tWZnZyUEUtTzQ5V3V3bzJ1bWZ0alRxWHJqa1ZvTWpVUGdjN3ZkQlZMSGNtNmxNbWZFTDhvVXRmaGloVXNwSjFOOVNWdVF5dVdFaDY0dllfZHNqSER0OExCVm0ycUZlaml1YTRmU1NHU0hCUk5yQnNBSmVZY1RYUVd2Zk9TWS1lX2lIOGdBdW5nczdRT29STGxfZDZmWFIzbEljSWFoSXExbnBpLThXcTEzdXZHUld5ODd2aUZZRTNsbS0tbjBkZ0tmRklCZlpFSWpTM2d6MQ?oc=5",
-   "z": "emergents"
+   "t": "Le Cac 40 ancré dans le rouge après de nouveaux chiffres inquiétants sur le plan de l'inflation aux Etats-Unis mais Oracle va soutenir le Nasdaq en ouverture",
+   "s": "Les Echos",
+   "u": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNVWNRY2NlZ0VTZUxZcEkxTV9jRmY2c3poemxWY3RkT3Y3d0ZTZUY3Sm05ZGhwVTFvZG1Td0ZPU0I2YlFIUmZFWFI5TGZ2YWhySTY2aUh2UVlzTGRyazhEVTJsVzdDdm1lYTBzSDdvNTkwUzkyU1lDSU1xcElSa2p4dGNnVzhSVzNmYmQxcmk0ZDVpQU1lRV95SkYxN25KTEY1SFJvOE5OZDNzeVpxWkFsVWp5ZW1QdUlOZHFJc2tmeUdlN2RGZVJMRkdYdEFCV3hIYmhza0VrS0JQX24xSkc0TmNyRVJzaXhicWdWT1o1d3RSaFdHcEh1X2x2NExidDNSeUVYNU5MUDBSeF9TMXpqZmc1ZGFUZ05RWDNIaWU1UGZQekJ1VXhFQ0NrTjdfcTdPcnJIQ0hTUVY3bzdxTlNSTS1kVGFBODF2MzNV?oc=5"
   },
   {
-   "t": "Les fonds de pension commencent à réduire leur exposition aux actifs américains",
-   "s": "ABC Bourse",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlhpcWQtQWhacllUME1ZcGFyRm54WDZoaFh2WVdZNlU1eHJCNGVSUVlIRTlkcTBqSG1QaGZQZmstSHpzcGlFdXBNQ19KLUNYS2NXM0RsNFV1ekhVQk4zMG9LSG1XUmVtMF9BbUhKSEN4VFE0cFdIb1diZUpad29XcXVHOUs0SkxDbTlIMTV2VVRoRFpxenBaN0NBVEdsSTVEZkV1aExJalVwSzBVZGk5Qmhpc0J5bDBuekZtUg?oc=5",
+   "t": "Une vague de ventes massives a déferlé sur Wall Street, anéantissant tous les gains du Dow Jones pour 2026.",
+   "s": "Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNlgxMXNhYzN1UjFCb1FhWWE5dnNQenJjUndVaUI4WThXajhnNDcwakZyNDk5WUI4RVBTMThSS0tIdXZUaFg2TURocGVvajMzaGVHM0pkRlBpXzBVbXJJLS1JYy0wUGhlS3R2b0wzeTJVeGRQdVlrT1J6cURFME9CT0RnUVA3TGVubmlxMkkySUd0UXNQdFNSS2wzWFZ4WE8wOWpr?oc=5",
    "z": "monde"
   },
   {
-   "t": "Pays émergents dans votre PEA : ce nouvel ETF divise les frais par 2",
-   "s": "Cryptoast",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMW8yeGNSRXZYVjMtdDBDRXRjMHJISTNhc0hiMGJPVVRUT3d1c1lkSmJMMGUyS2FRVzJ1RHhSanhLRFpnZmZXQTZLNklDU2c3TG85anZVaWdOR0FXMXM3eDdCbDdqYlQxTHRfVURkaFVTcFotY255TXl3b2o0dG83elRhSzZCRzFORlU3TUk3eE9xdw?oc=5",
-   "z": "emergents"
+   "t": "Les actions hongkongaises ouvrent en baisse, dans le sillage de Wall Street, les investisseurs analysant les détails de la rencontre Trump-Xi",
+   "s": "Zonebourse Suisse",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMHpBZld2dzZIVE8tRmVhM1JyVXV0VC00SktyTWF2eVVNdmRTaTNpbDRhQU52eXJsS2hVSlVUSEF0R2t5X3BIaWc3aGVZTHpGNFJ6MGNCa3dMdmMyT2FWWFloSmNtNE55QVhMN2VFTzVZZmFjYndJN0V6TUNxTjRlMGpGVzUydUxJZlVHQ2gxNVE5SXB5WllhWmpfclhFbzVhY1hkRXExNmdUZERaRWwzNzZNRmZxcXI4UU1ZcXJweG5Pd1JZRWh6a1RXRWdNRVNoSzRncGFEdjVNdGFIbnFSMmh1REZmUF9EYUl1elpZaw?oc=5",
+   "z": "monde"
   },
   {
-   "t": "OBLIGATIONS INDIENNES - Les obligations indiennes pourraient progresser, l’inflation étant inférieure aux prévisions et le pétrole reculant",
+   "t": "Wall Street s'effondre, le Dow Jones et le Nasdaq effacent leurs gains de l'année.",
+   "s": "Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekxXdHF6TzJ4aEpMUG9ra0hudTV5b3pfTXFxODIyc2JnbF9BV3R1bFN1VGF4X3BvRTNPdGV4Wkh3MmhJZV9odjEySENJRlJ4TE8zUjNyWTdETVQxMDVNcVBhOUVSWnQ1SlJ6UnllVVU5NkVOZnR1eXlXNzA1cnZDMTYwZVhzWHlPZXdWYXNiUVdaQQ?oc=5",
+   "z": "monde"
+  },
+  {
+   "t": "Wall Street: Oracle remporte l'adhésion des investisseurs mais le marché patine",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbV91R2dGaGZNdUg0UHdSVjkzeU9obFNfOHRoZ2xyX1FuMldZR2hyZGRhak1pTEFzX01KdXhRQkROUXRiekFNX3ZnOTFCWXlDRjdCY0RIa3Vta3htNDh1U1FTbHV5QUhKeFBmMFZ6SEFIRzM5UmUzaW1XR05vNHNtX0xqVEttY0pqN3NoRHZrUVVTZUpLNWFVOTJac1U3QmJFOGZxWHhsZFRnZVFZeUhaMWdFY1dEYUpNZXAzRnZhYmJaN2tITHFoNTVKekthLVZ1NzJ2VE9R?oc=5",
+   "z": "monde"
+  },
+  {
+   "t": "MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qVl8taWpqb3ZoZnNzWmJTVDE0c08zY2JqSGh3VFJnekVaSzg2Mm8xWThrTDBCWHFDY2cyN3o3V3hoWFU5OWVFOGFmOEN6TjQ?oc=5",
+   "z": "us"
+  },
+  {
+   "t": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "KERING Cours Action KER, Cotation Bourse Euronext Paris",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+   "s": "Boursorama",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+   "z": "europe"
+  },
+  {
+   "t": "Le Nikkei japonais recule, les perspectives restrictives de la Fed pesant sur le sentiment",
    "s": "Zonebourse Suisse",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOODRHVUxFTlNTT0U2clVuczNoY01EWHpjbGhVY3ZjNWNYaW9LdUl5MF9MNG9fY0ZUVnBIblUyVkJ5cU1uSmZzRUZFWDRtMEtQQXVfZ0VDa3hpUXl1bFJRNkNwcExRdFFicG9McHJHRG9MdC1Vd3E4aGVNX3dLYWg0R3FtQzJHTk1acUhELTBwYWRyNEJoYV9VZ2tYX3B1V29WYVJJc1hsT0V3VGVWTTY4ZmJOX05YZklqZUJ4ZFhSdXJfNzlCb3lZRDlGWXVzaVhfT001Z3BfVnpTb2dLVWNjWXVhQ0lMbHVwM0hDaw?oc=5",
-   "z": "emergents"
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV0V4T2pac1BhR2x1QVVxZG1LTXA0eXhGRkY2TW9QQ2RkQUdKRHlqb3VEd3E3TFBGckNGVWg4aHZ1ZHFLUGc0RF9CMG9aYlgtX1VuSnRVbXhZUXBKaG10Ry1Ba1ZBVnNkM3FlWHE1TE1tT1QzV1BMUlh4a09nMnhMODhyMWpRM0RJTFdmY0pVZ055U21DWEoxYjBSQXNNeldVMjlvWllpS0ZxVU1raW9oQTJtMzZwMmNmdlk4SnlHSEJZNDdzTEg3Y0ZlcFF0QzVGb2c0cDJrVFF0MFhNb2RzV1ZDcw?oc=5",
+   "z": "japon"
+  },
+  {
+   "t": "Intel : Toray aurait adapté des machines de bonding",
+   "s": "NeoTeo",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2t2NmY5WFB1UE1lblBYOEhmWEFUVlk5eTBwZ192WkdtNVhtZFJEc25yQlVPcjFZMDd6TDBkS1J3NGpRdHB2MDIzY1NaY19SUXE2X0stNXJwcERVX2ZfbWRzMlhIWFliSlpuNVREMHFSZndPX01RdFRYZEtrcDQzdzVsUTBVMWlTMTVodXM0ZFZXdm9B?oc=5",
+   "z": "japon"
+  },
+  {
+   "t": "Les obligations japonaises de référence progressent, les actions mondiales chutant avant la Banque du Japon",
+   "s": "Zonebourse",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNzMxdnMwdWJILWNfOTZnRVBZbUFmVkJZMGZUWTNSOWg5RlFXYmt1c3gyOFJJVTdqUEMxRHV5QzBYNWpKbDN2Qll5VHU0Zm1HR0FNaEJqM3JkTVZvTzkzVGlRS2NUeWxzU3JZLWxqYTE0WGp0UkMyV0RTekl2cENXeWVqdGIxVEl1QnVJbVVMWHpjYXhJVVg3aTh1cDVQUWwzZU1Xb1ZVUkF2NEhlVnVkVmh4SEJVZ3l4OXFyYWZ2dGdyWHgxV1FKMDdZYWpzRlFGMS1rNDBXeVpWQTl4SHJSeTFmU28xNUxiSWdQWlViTnR0UQ?oc=5",
+   "z": "japon"
+  },
+  {
+   "t": "Les taux d'intérêt japonais augmentent, mais les flux de capitaux ne sont pas encore rentrés chez eux.",
+   "s": "Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORHJRRUNURVN6TmdTdkpFZW5VQU5US1cyM2NuWFc3SWg0cGFCTlpnSG8zMkpLVi15RnlwMXZHU1JZOGpxbE5UNnZiSERac0I4ODFvWlpvbG5zakpGNHJseGhuRVk5ZVo3bXhvOC1qVHVNM3dCVU9mRmozRm9nUmJEU29B?oc=5",
+   "z": "japon"
   }
  ],
- "lesson": "Le mot du jour : la « banque centrale ». C'est l'institution qui fixe le prix de l'argent dans une zone : la Fed aux États-Unis, la BCE en Europe, la Banque du Japon à Tokyo. Quand elle relève ses taux, emprunter coûte plus cher, l'économie ralentit un peu et les actions de croissance comme la tech sont souvent chahutées. Cette semaine, trois grandes banques centrales décident en quelques jours, d'où la nervosité actuelle des marchés."
+ "lesson": "Le rendement d'un livret réglementé est garanti mais souvent proche de l'inflation : il protège ton épargne, il ne la fait pas vraiment grossir."
 }
