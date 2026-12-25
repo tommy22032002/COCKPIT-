@@ -113,6 +113,26 @@ final class FortuneoParse {
         return o;
     }
 
+    /** Informations d'un livret : taux, intérêts courus, date d'ouverture. */
+    static Map<String, Object> compteInfo(List<String> t) {
+        int i = idx(t, "Taux d'intérêt en vigueur");
+        if (i < 0) return null;
+        String compte = null;
+        for (String x : t) for (String c : COMPTES) if (compte == null && x.trim().toLowerCase(Locale.FRANCE).startsWith(c.toLowerCase(Locale.FRANCE))) compte = c;
+        if (compte == null) return null;
+        Map<String, Object> o = new LinkedHashMap<>();
+        o.put("compte", compte);
+        String taux = apres(t, i);
+        if (taux != null && pct(taux)) o.put("taux", num(taux));
+        for (int j = 0; j < t.size(); j++) {
+            String x = t.get(j);
+            if (x.startsWith("Intérêts courus au")) { String v = apres(t, j); if (v != null && amt(v)) { o.put("courus", r2(num(v))); o.put("courus_au", x.substring(18).trim()); } }
+            else if (x.startsWith("Intérêts suppl")) { String v = apres(t, j); if (v != null && amt(v)) o.put("supp", r2(num(v))); }
+            else if (x.startsWith("Date d'ouverture")) { String v = apres(t, j); if (v != null) o.put("ouverture", v); }
+        }
+        return o.size() > 2 ? o : null;
+    }
+
     private static final String[] COMPTES = {"Livret +", "Compte courant", "LEP", "LDDS", "LIVRET A", "Livret dépenses occasionnelles", "PEA"};
     private static final Pattern DATE_C = Pattern.compile("^(\\d{1,2}) ([a-zéûôA-ZÉ]+)( \\d{4})?$");
 
