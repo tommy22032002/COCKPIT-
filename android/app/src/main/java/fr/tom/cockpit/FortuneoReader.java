@@ -75,8 +75,9 @@ public class FortuneoReader extends AccessibilityService {
                                 prevenir("Fortuneo introuvable", "Ouvre l'appli Fortuneo puis appuie sur le bouton.");
                             } else {
                                 captures++;
-                                prevenir("Écran enregistré (" + captures + ")",
-                                        r == 2 ? "Comptes et soldes mis à jour. Continue de capturer." : "Tu peux continuer à capturer d'autres écrans.");
+                                String quoi = r == 2 ? "Comptes et soldes" : r == 3 ? "PEA et ses lignes" : r == 4 ? "Assurance-vie : détail"
+                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : "Écran gardé (non reconnu)";
+                                prevenir("Capture " + captures + " : " + quoi, "Enregistré. Continue de capturer.");
                             }
                         }
                     });
@@ -122,27 +123,80 @@ public class FortuneoReader extends AccessibilityService {
             int[] n = {0};
             walk(root, txt, dep, 0, n);
             if (manuel) journal(txt, dep);
+            int det = detail(txt);
+            if (det != 0) return det;
             JSONArray acc = extraire(txt, dep);
             if (acc == null) {
-                statut("écran sans liste de comptes (" + txt.size() + " textes)");
+                statut("écran non reconnu (" + txt.size() + " textes)");
                 return 1; // on garde la dernière lecture valable
             }
-            JSONObject o = new JSONObject();
-            SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
-            f.setTimeZone(TimeZone.getTimeZone("UTC"));
-            o.put("at", f.format(new java.util.Date()));
+            JSONObject o = charger();
+            o.put("at", maintenant());
             o.put("acc", acc);
-            File tmp = new File(getFilesDir(), "fortuneo_live.tmp");
-            try (FileOutputStream fo = new FileOutputStream(tmp)) {
-                fo.write(o.toString().getBytes("UTF-8"));
-            }
-            tmp.renameTo(new File(getFilesDir(), "fortuneo_live.json"));
+            ecrire(o);
             statut("ok : " + acc.length() + " comptes");
             return 2;
         } catch (Throwable t) {
             // jamais de plantage : on ignore
             return 0;
         }
+    }
+
+    private static String maintenant() {
+        SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
+        f.setTimeZone(TimeZone.getTimeZone("UTC"));
+        return f.format(new java.util.Date());
+    }
+
+    private JSONObject charger() {
+        try {
+            File f = new File(getFilesDir(), "fortuneo_live.json");
+            if (f.exists()) return new JSONObject(new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8"));
+        } catch (Throwable t) {
+            // fichier illisible : on repart d'un fichier neuf
+        }
+        return new JSONObject();
+    }
+
+    private void ecrire(JSONObject o) throws Exception {
+        File tmp = new File(getFilesDir(), "fortuneo_live.tmp");
+        try (FileOutputStream fo = new FileOutputStream(tmp)) {
+            fo.write(o.toString().getBytes("UTF-8"));
+        }
+        tmp.renameTo(new File(getFilesDir(), "fortuneo_live.json"));
+    }
+
+    /** Écrans détaillés : 3 = PEA, 4 = assurance-vie (détail), 5 = supports, 6 = historique ; 0 = pas reconnu. */
+    private synchronized int detail(List<String> txt) throws Exception {
+        java.util.Map<String, Object> p = FortuneoParse.pea(txt);
+        if (p != null) {
+            JSONObject o = charger();
+            JSONObject n = new JSONObject(p);
+            n.put("at", maintenant());
+            o.put("pea", n);
+            ecrire(o);
+            statut("ok : PEA " + ((List<?>) p.get("pos")).size() + " lignes");
+            return 3;
+        }
+        java.util.Map<String, Object> d = FortuneoParse.avDetail(txt);
+        if (d != null) return av("detail", new JSONObject(d), 4);
+        List<Object> s = FortuneoParse.avSupports(txt);
+        if (s != null) return av("supports", new JSONArray(s), 5);
+        List<Object> hi = FortuneoParse.avHist(txt);
+        if (hi != null) return av("hist", new JSONArray(hi), 6);
+        return 0;
+    }
+
+    private int av(String sous, Object valeur, int code) throws Exception {
+        JSONObject o = charger();
+        JSONObject a = o.optJSONObject("av");
+        if (a == null) a = new JSONObject();
+        a.put(sous, valeur);
+        a.put(sous + "_at", maintenant());
+        o.put("av", a);
+        ecrire(o);
+        statut("ok : assurance-vie " + sous);
+        return code;
     }
 
     private String derniereSignature = "";
