@@ -30,7 +30,37 @@ public class FortuneoReader extends AccessibilityService {
     private static final String PKG = "com.fortuneo.android";
     private static final Pattern AMT = Pattern.compile("^-?\\d{1,3}(?:[\\s\\u00a0\\u202f]\\d{3})*,\\d{2}\\s*€$");
     private final Handler h = new Handler(Looper.getMainLooper());
-    private final Runnable dump = this::lire;
+    private final Runnable dump = () -> lire();
+
+    /** Bouton d'accessibilité (la pastille « C ») : relit Fortuneo tout de suite puis ouvre Capital. */
+    @Override
+    protected void onServiceConnected() {
+        super.onServiceConnected();
+        try {
+            getAccessibilityButtonController().registerAccessibilityButtonCallback(
+                    new android.accessibilityservice.AccessibilityButtonController.AccessibilityButtonCallback() {
+                        @Override
+                        public void onClicked(android.accessibilityservice.AccessibilityButtonController c) {
+                            h.removeCallbacks(dump);
+                            if (lire()) {
+                                try {
+                                    android.content.Intent i = new android.content.Intent(FortuneoReader.this, MainActivity.class);
+                                    i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                                    startActivity(i);
+                                } catch (Throwable t) {
+                                    // ouverture refusée : les soldes sont quand même enregistrés
+                                }
+                            } else {
+                                android.widget.Toast.makeText(FortuneoReader.this,
+                                        "Ouvre d'abord l'écran « Comptes » de Fortuneo, puis appuie sur le bouton.",
+                                        android.widget.Toast.LENGTH_LONG).show();
+                            }
+                        }
+                    });
+        } catch (Throwable t) {
+            // pas de bouton disponible sur cette version d'Android : la lecture automatique reste active
+        }
+    }
 
     @Override
     public void onAccessibilityEvent(AccessibilityEvent ev) {
@@ -40,16 +70,18 @@ public class FortuneoReader extends AccessibilityService {
         h.postDelayed(dump, 800);
     }
 
-    private void lire() {
+    /** Lit l'écran Fortuneo affiché ; renvoie vrai si une liste de comptes valide a été enregistrée. */
+    private boolean lire() {
         try {
             AccessibilityNodeInfo root = getRootInActiveWindow();
-            if (root == null) return;
+            if (root == null) return false;
+            if (root.getPackageName() == null || !PKG.equals(root.getPackageName().toString())) return false;
             List<String> txt = new ArrayList<>();
             List<Integer> dep = new ArrayList<>();
             int[] n = {0};
             walk(root, txt, dep, 0, n);
             JSONArray acc = extraire(txt, dep);
-            if (acc == null) return; // écran sans liste de comptes : on garde la dernière lecture valable
+            if (acc == null) return false; // écran sans liste de comptes : on garde la dernière lecture valable
             JSONObject o = new JSONObject();
             SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
             f.setTimeZone(TimeZone.getTimeZone("UTC"));
@@ -60,8 +92,10 @@ public class FortuneoReader extends AccessibilityService {
                 fo.write(o.toString().getBytes("UTF-8"));
             }
             tmp.renameTo(new File(getFilesDir(), "fortuneo_live.json"));
+            return true;
         } catch (Throwable t) {
             // jamais de plantage : on ignore
+            return false;
         }
     }
 
