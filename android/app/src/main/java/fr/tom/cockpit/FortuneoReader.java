@@ -41,6 +41,7 @@ public class FortuneoReader extends AccessibilityService {
                     new android.accessibilityservice.AccessibilityButtonController.AccessibilityButtonCallback() {
                         @Override
                         public void onClicked(android.accessibilityservice.AccessibilityButtonController c) {
+                            statut("bouton appuyé");
                             h.removeCallbacks(dump);
                             if (lire()) {
                                 try {
@@ -74,14 +75,34 @@ public class FortuneoReader extends AccessibilityService {
     private boolean lire() {
         try {
             AccessibilityNodeInfo root = getRootInActiveWindow();
-            if (root == null) return false;
-            if (root.getPackageName() == null || !PKG.equals(root.getPackageName().toString())) return false;
+            if (root == null || root.getPackageName() == null || !PKG.equals(root.getPackageName().toString())) {
+                // la fenêtre active est peut-être le menu du bouton : on cherche la fenêtre Fortuneo parmi toutes
+                root = null;
+                try {
+                    for (android.view.accessibility.AccessibilityWindowInfo w : getWindows()) {
+                        AccessibilityNodeInfo r = w.getRoot();
+                        if (r != null && r.getPackageName() != null && PKG.equals(r.getPackageName().toString())) {
+                            root = r;
+                            break;
+                        }
+                    }
+                } catch (Throwable t) {
+                    root = null;
+                }
+            }
+            if (root == null) {
+                statut("fenêtre Fortuneo introuvable");
+                return false;
+            }
             List<String> txt = new ArrayList<>();
             List<Integer> dep = new ArrayList<>();
             int[] n = {0};
             walk(root, txt, dep, 0, n);
             JSONArray acc = extraire(txt, dep);
-            if (acc == null) return false; // écran sans liste de comptes : on garde la dernière lecture valable
+            if (acc == null) {
+                statut("écran sans liste de comptes (" + txt.size() + " textes)");
+                return false; // on garde la dernière lecture valable
+            }
             JSONObject o = new JSONObject();
             SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
             f.setTimeZone(TimeZone.getTimeZone("UTC"));
@@ -92,10 +113,24 @@ public class FortuneoReader extends AccessibilityService {
                 fo.write(o.toString().getBytes("UTF-8"));
             }
             tmp.renameTo(new File(getFilesDir(), "fortuneo_live.json"));
+            statut("ok : " + acc.length() + " comptes");
             return true;
         } catch (Throwable t) {
             // jamais de plantage : on ignore
             return false;
+        }
+    }
+
+    /** Dernier résultat de lecture (sans aucun montant), pour comprendre en cas de problème. */
+    private void statut(String s) {
+        try {
+            File dir = getExternalFilesDir(null);
+            if (dir == null) dir = getFilesDir();
+            try (FileOutputStream fo = new FileOutputStream(new File(dir, "fortuneo_statut.txt"))) {
+                fo.write((new java.util.Date() + " : " + s + "\n").getBytes("UTF-8"));
+            }
+        } catch (Throwable t) {
+            // ignoré
         }
     }
 
