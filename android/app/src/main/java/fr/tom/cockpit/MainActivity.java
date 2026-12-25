@@ -176,7 +176,6 @@ public class MainActivity extends Activity {
         web.setBackgroundColor(Color.parseColor("#0C0F15"));
         setContentView(web);
 
-        WebView.setWebContentsDebuggingEnabled(true); // DIAGNOSTIC USB TEMPORAIRE : à retirer
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
