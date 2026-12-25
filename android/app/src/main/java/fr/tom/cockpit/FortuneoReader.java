@@ -30,9 +30,37 @@ public class FortuneoReader extends AccessibilityService {
     private static final String PKG = "com.fortuneo.android";
     private static final Pattern AMT = Pattern.compile("^-?\\d{1,3}(?:[\\s\\u00a0\\u202f]\\d{3})*,\\d{2}\\s*€$");
     private final Handler h = new Handler(Looper.getMainLooper());
-    private final Runnable dump = () -> lire();
+    private final Runnable dump = () -> lire(false);
+    private int captures = 0;
 
-    /** Bouton d'accessibilité (la pastille « C ») : relit Fortuneo tout de suite puis ouvre Capital. */
+    /** Petite notification discrète (remplacée à chaque capture, disparaît toute seule) ; à défaut, un message. */
+    private void prevenir(String titre, String texte) {
+        try {
+            android.app.NotificationManager nm = (android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE);
+            if (nm == null || !nm.areNotificationsEnabled()) {
+                android.widget.Toast.makeText(this, titre, android.widget.Toast.LENGTH_SHORT).show();
+                return;
+            }
+            nm.createNotificationChannel(new android.app.NotificationChannel("fortuneo_capture", "Capture Fortuneo",
+                    android.app.NotificationManager.IMPORTANCE_LOW));
+            android.app.Notification n = new android.app.Notification.Builder(this, "fortuneo_capture")
+                    .setSmallIcon(android.R.drawable.ic_menu_save)
+                    .setContentTitle(titre)
+                    .setContentText(texte)
+                    .setTimeoutAfter(4000)
+                    .setOnlyAlertOnce(true)
+                    .build();
+            nm.notify(7301, n);
+        } catch (Throwable t) {
+            try {
+                android.widget.Toast.makeText(this, titre, android.widget.Toast.LENGTH_SHORT).show();
+            } catch (Throwable t2) {
+                // ignoré
+            }
+        }
+    }
+
+    /** Bouton d'accessibilité (la pastille « C ») : enregistre l écran Fortuneo affiché et prévient par une notification. */
     @Override
     protected void onServiceConnected() {
         super.onServiceConnected();
@@ -41,20 +69,14 @@ public class FortuneoReader extends AccessibilityService {
                     new android.accessibilityservice.AccessibilityButtonController.AccessibilityButtonCallback() {
                         @Override
                         public void onClicked(android.accessibilityservice.AccessibilityButtonController c) {
-                            statut("bouton appuyé");
                             h.removeCallbacks(dump);
-                            if (lire()) {
-                                try {
-                                    android.content.Intent i = new android.content.Intent(FortuneoReader.this, MainActivity.class);
-                                    i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP);
-                                    startActivity(i);
-                                } catch (Throwable t) {
-                                    // ouverture refusée : les soldes sont quand même enregistrés
-                                }
+                            int r = lire(true);
+                            if (r == 0) {
+                                prevenir("Fortuneo introuvable", "Ouvre l'appli Fortuneo puis appuie sur le bouton.");
                             } else {
-                                android.widget.Toast.makeText(FortuneoReader.this,
-                                        "Ouvre d'abord l'écran « Comptes » de Fortuneo, puis appuie sur le bouton.",
-                                        android.widget.Toast.LENGTH_LONG).show();
+                                captures++;
+                                prevenir("Écran enregistré (" + captures + ")",
+                                        r == 2 ? "Comptes et soldes mis à jour. Continue de capturer." : "Tu peux continuer à capturer d'autres écrans.");
                             }
                         }
                     });
@@ -71,8 +93,9 @@ public class FortuneoReader extends AccessibilityService {
         h.postDelayed(dump, 800);
     }
 
-    /** Lit l'écran Fortuneo affiché ; renvoie vrai si une liste de comptes valide a été enregistrée. */
-    private boolean lire() {
+    /** Lit l'écran Fortuneo affiché. Renvoie 0 : fenêtre introuvable, 1 : écran lu, 2 : liste de comptes enregistrée.
+     *  manuel (bouton) : l'écran est aussi gardé dans le journal. */
+    private int lire(boolean manuel) {
         try {
             AccessibilityNodeInfo root = getRootInActiveWindow();
             if (root == null || root.getPackageName() == null || !PKG.equals(root.getPackageName().toString())) {
@@ -92,17 +115,17 @@ public class FortuneoReader extends AccessibilityService {
             }
             if (root == null) {
                 statut("fenêtre Fortuneo introuvable");
-                return false;
+                return 0;
             }
             List<String> txt = new ArrayList<>();
             List<Integer> dep = new ArrayList<>();
             int[] n = {0};
             walk(root, txt, dep, 0, n);
-            journal(txt, dep);
+            if (manuel) journal(txt, dep);
             JSONArray acc = extraire(txt, dep);
             if (acc == null) {
                 statut("écran sans liste de comptes (" + txt.size() + " textes)");
-                return false; // on garde la dernière lecture valable
+                return 1; // on garde la dernière lecture valable
             }
             JSONObject o = new JSONObject();
             SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
@@ -115,10 +138,10 @@ public class FortuneoReader extends AccessibilityService {
             }
             tmp.renameTo(new File(getFilesDir(), "fortuneo_live.json"));
             statut("ok : " + acc.length() + " comptes");
-            return true;
+            return 2;
         } catch (Throwable t) {
             // jamais de plantage : on ignore
-            return false;
+            return 0;
         }
     }
 
