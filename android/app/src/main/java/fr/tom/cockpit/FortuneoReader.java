@@ -76,7 +76,7 @@ public class FortuneoReader extends AccessibilityService {
                             } else {
                                 captures++;
                                 String quoi = r == 2 ? "Comptes et soldes" : r == 3 ? "PEA et ses lignes" : r == 4 ? "Assurance-vie : détail"
-                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : "Écran gardé (non reconnu)";
+                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : r == 8 ? "Budget : catégories" : r == 9 ? "Mouvements du compte" : "Écran gardé (non reconnu)";
                                 prevenir("Capture " + captures + " : " + quoi, "Enregistré. Continue de capturer.");
                             }
                         }
@@ -192,6 +192,58 @@ public class FortuneoReader extends AccessibilityService {
             ecrire(o);
             statut("ok : support " + sd.get("n"));
             return 7;
+        }
+        java.util.Map<String, Object> bu = FortuneoParse.budget(txt);
+        if (bu != null) {
+            JSONObject o = charger();
+            JSONObject b = o.optJSONObject("bud");
+            String cle = String.valueOf(bu.get("y"));
+            JSONObject an = b == null ? null : b.optJSONObject(cle);
+            if (b == null) b = new JSONObject();
+            if (an == null) an = new JSONObject();
+            JSONObject cats = an.optJSONObject("cats");
+            if (cats == null) cats = new JSONObject();
+            for (Object c : (List<?>) bu.get("cats")) {
+                java.util.Map<?, ?> cm = (java.util.Map<?, ?>) c;
+                cats.put(cm.get("n") + (((Number) cm.get("a")).doubleValue() < 0 ? " (sorties)" : " (entrées)"), new JSONObject((java.util.Map) cm));
+            }
+            an.put("cats", cats);
+            if (bu.containsKey("in")) an.put("in", new JSONObject((java.util.Map) bu.get("in")));
+            if (bu.containsKey("out")) an.put("out", new JSONObject((java.util.Map) bu.get("out")));
+            an.put("at", maintenant());
+            b.put(cle, an);
+            o.put("bud", b);
+            ecrire(o);
+            statut("ok : budget " + cle);
+            return 8;
+        }
+        java.util.Calendar cal = java.util.Calendar.getInstance();
+        java.util.Map<String, Object> mv = FortuneoParse.mouvements(txt, cal.get(java.util.Calendar.YEAR), cal.get(java.util.Calendar.MONTH) + 1);
+        if (mv != null) {
+            JSONObject o = charger();
+            JSONObject all = o.optJSONObject("mv");
+            if (all == null) all = new JSONObject();
+            String compte = String.valueOf(mv.get("compte"));
+            JSONObject c = all.optJSONObject(compte);
+            JSONArray ops = c == null ? new JSONArray() : c.optJSONArray("ops");
+            if (ops == null) ops = new JSONArray();
+            for (Object e : (List<?>) mv.get("ops")) {
+                JSONObject n = new JSONObject((java.util.Map) e);
+                boolean deja = false;
+                for (int i = 0; i < ops.length(); i++) {
+                    JSONObject x = ops.getJSONObject(i);
+                    if (x.optString("d").equals(n.optString("d")) && x.optString("l").equals(n.optString("l")) && x.optDouble("a") == n.optDouble("a")) deja = true;
+                }
+                if (!deja) ops.put(n);
+            }
+            JSONObject nc = new JSONObject();
+            nc.put("ops", ops);
+            nc.put("at", maintenant());
+            all.put(compte, nc);
+            o.put("mv", all);
+            ecrire(o);
+            statut("ok : mouvements " + compte + " (" + ops.length() + ")");
+            return 9;
         }
         java.util.Map<String, Object> d = FortuneoParse.avDetail(txt);
         if (d != null) return av("detail", new JSONObject(d), 4);
