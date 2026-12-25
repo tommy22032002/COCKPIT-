@@ -76,7 +76,7 @@ public class FortuneoReader extends AccessibilityService {
                             } else {
                                 captures++;
                                 String quoi = r == 2 ? "Comptes et soldes" : r == 3 ? "PEA et ses lignes" : r == 4 ? "Assurance-vie : détail"
-                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : "Écran gardé (non reconnu)";
+                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : "Écran gardé (non reconnu)";
                                 prevenir("Capture " + captures + " : " + quoi, "Enregistré. Continue de capturer.");
                             }
                         }
@@ -177,6 +177,21 @@ public class FortuneoReader extends AccessibilityService {
             ecrire(o);
             statut("ok : PEA " + ((List<?>) p.get("pos")).size() + " lignes");
             return 3;
+        }
+        java.util.Map<String, Object> sd = FortuneoParse.avSupportDetail(txt);
+        if (sd != null) {
+            JSONObject o = charger();
+            JSONObject a = o.optJSONObject("av");
+            if (a == null) a = new JSONObject();
+            JSONObject all = a.optJSONObject("sd");
+            if (all == null) all = new JSONObject();
+            all.put(String.valueOf(sd.get("n")), new JSONObject(sd));
+            a.put("sd", all);
+            a.put("sd_at", maintenant());
+            o.put("av", a);
+            ecrire(o);
+            statut("ok : support " + sd.get("n"));
+            return 7;
         }
         java.util.Map<String, Object> d = FortuneoParse.avDetail(txt);
         if (d != null) return av("detail", new JSONObject(d), 4);

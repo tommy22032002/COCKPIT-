@@ -93,6 +93,26 @@ final class FortuneoParse {
         return o;
     }
 
+    /** Écran de détail d'un support d'assurance-vie : parts, valeur liquidative, prix de revient. */
+    static Map<String, Object> avSupportDetail(List<String> t) {
+        int i = idx(t, "Nombre de parts");
+        if (i < 2 || i + 1 >= t.size()) return null;
+        String vl = apres(t, idx(t, "Valeur liquidative")), val = apres(t, idx(t, "Montant"));
+        String pru = apres(t, idx(t, "Prix de revient")), pv = apres(t, idx(t, "+/- value")), perf = apres(t, idx(t, "Performance"));
+        String dv = apres(t, idx(t, "Date de valeur"));
+        if (!amt(vl) || !amt(val) || !amt(pru)) return null;
+        Map<String, Object> o = new LinkedHashMap<>();
+        o.put("n", t.get(i - 2));
+        o.put("parts", Double.parseDouble(t.get(i + 1).trim().replace(',', '.').replaceAll("[^0-9.]", "")));
+        o.put("vl", num(vl));
+        o.put("d", dv == null ? "" : dv);
+        o.put("val", r2(num(val)));
+        o.put("pru", num(pru));
+        o.put("perf", perf != null && pct(perf) ? num(perf) : 0.0);
+        o.put("pv", pv != null && amt(pv) ? r2(num(pv)) : 0.0);
+        return o;
+    }
+
     /** Onglet DÉTAIL de l'assurance-vie ; null si ce n'est pas lui. */
     static Map<String, Object> avDetail(List<String> t) {
         int iC = idx(t, "Votre contrat au");
