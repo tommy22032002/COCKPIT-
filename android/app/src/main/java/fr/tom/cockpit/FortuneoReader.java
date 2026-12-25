@@ -76,7 +76,7 @@ public class FortuneoReader extends AccessibilityService {
                             } else {
                                 captures++;
                                 String quoi = r == 2 ? "Comptes et soldes" : r == 3 ? "PEA et ses lignes" : r == 4 ? "Assurance-vie : détail"
-                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : r == 8 ? "Budget : catégories" : r == 9 ? "Mouvements du compte" : "Écran gardé (non reconnu)";
+                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : r == 8 ? "Budget : catégories" : r == 9 ? "Mouvements du compte" : r == 10 ? "Informations du compte" : "Écran gardé (non reconnu)";
                                 prevenir("Capture " + captures + " : " + quoi, "Enregistré. Continue de capturer.");
                             }
                         }
@@ -217,6 +217,18 @@ public class FortuneoReader extends AccessibilityService {
             statut("ok : budget " + cle);
             return 8;
         }
+        java.util.Map<String, Object> ci = FortuneoParse.compteInfo(txt);
+        if (ci != null) {
+            JSONObject o = charger();
+            JSONObject all = o.optJSONObject("info");
+            if (all == null) all = new JSONObject();
+            JSONObject n = new JSONObject(ci);
+            n.put("at", maintenant());
+            all.put(String.valueOf(ci.get("compte")), n);
+            o.put("info", all);
+            ecrire(o);
+            statut("ok : infos " + ci.get("compte"));
+        }
         java.util.Calendar cal = java.util.Calendar.getInstance();
         java.util.Map<String, Object> mv = FortuneoParse.mouvements(txt, cal.get(java.util.Calendar.YEAR), cal.get(java.util.Calendar.MONTH) + 1);
         if (mv != null) {
@@ -245,6 +257,7 @@ public class FortuneoReader extends AccessibilityService {
             statut("ok : mouvements " + compte + " (" + ops.length() + ")");
             return 9;
         }
+        if (ci != null) return 10;
         java.util.Map<String, Object> d = FortuneoParse.avDetail(txt);
         if (d != null) return av("detail", new JSONObject(d), 4);
         List<Object> s = FortuneoParse.avSupports(txt);
