@@ -98,6 +98,7 @@ public class FortuneoReader extends AccessibilityService {
             List<Integer> dep = new ArrayList<>();
             int[] n = {0};
             walk(root, txt, dep, 0, n);
+            journal(txt, dep);
             JSONArray acc = extraire(txt, dep);
             if (acc == null) {
                 statut("écran sans liste de comptes (" + txt.size() + " textes)");
@@ -118,6 +119,31 @@ public class FortuneoReader extends AccessibilityService {
         } catch (Throwable t) {
             // jamais de plantage : on ignore
             return false;
+        }
+    }
+
+    private String derniereSignature = "";
+
+    /** Journal des écrans Fortuneo lus (texte seulement, longs numéros masqués), pour apprendre à lire PEA, actions, assurance-vie. */
+    private void journal(List<String> txt, List<Integer> dep) {
+        try {
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < txt.size(); i++) {
+                String t = txt.get(i).replaceAll("[0-9]{6,}", "######").replace('\n', ' ');
+                sb.append(dep.get(i)).append('|').append(t).append('\n');
+            }
+            String sig = Integer.toString(sb.toString().hashCode());
+            if (sig.equals(derniereSignature)) return;
+            derniereSignature = sig;
+            File dir = getExternalFilesDir(null);
+            if (dir == null) dir = getFilesDir();
+            File f = new File(dir, "fortuneo_ecrans.txt");
+            if (f.length() > 400000) f.delete();
+            try (FileOutputStream fo = new FileOutputStream(f, true)) {
+                fo.write(("=== " + new java.util.Date() + " · " + txt.size() + " textes\n" + sb).getBytes("UTF-8"));
+            }
+        } catch (Throwable t) {
+            // ignoré
         }
     }
 
