@@ -15,7 +15,7 @@ final class FortuneoParse {
     static final Pattern AMT = Pattern.compile("^[+-]?\\d{1,3}(?:[\\s\\u00a0\\u202f]\\d{3})*,\\d{2,3}\\s*€$");
     static final Pattern PCT = Pattern.compile("^[+-]?\\d+(?:,\\d+)?\\s*%$");
     static final Pattern DATE = Pattern.compile("^\\d{2}/\\d{2}$");
-    static final Pattern DATE_L = Pattern.compile("^\\d{1,2} [a-zéûô]+ \\d{4}$");
+    static final Pattern DATE_L = Pattern.compile("^\\d{1,2} [a-zéûôA-ZÉ]+ \\d{4}$", Pattern.CASE_INSENSITIVE);
     static final Pattern QTY = Pattern.compile("^\\d+$");
     static final Pattern NUM = Pattern.compile("^[+-]?\\d{1,3}(?:[\\s\\u00a0\\u202f]\\d{3})*(?:,\\d+)?$");
     private static final String[] MOIS = {"janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -113,6 +113,69 @@ final class FortuneoParse {
         return o;
     }
 
+    private static final String[] COMPTES = {"Livret +", "Compte courant", "LEP", "LDDS", "LIVRET A", "Livret dépenses occasionnelles", "PEA"};
+    private static final Pattern DATE_C = Pattern.compile("^(\\d{1,2}) ([a-zéûôA-ZÉ]+)( \\d{4})?$");
+
+    private static int mois(String s) {
+        for (int i = 0; i < 12; i++) if (MOIS[i].equals(s.toLowerCase(Locale.FRANCE))) return i + 1;
+        return -1;
+    }
+
+    /** Historique d'un compte (livret, compte courant) : {compte, ops:[{d,l,a}]}. Les lignes sans date visible sont ignorées. */
+    static Map<String, Object> mouvements(List<String> t, int annee, int moisCourant) {
+        if (t.contains("Assurance-Vie") || !t.contains("HISTORIQUE") && !t.contains("Compte courant")) return null;
+        String compte = null;
+        for (String x : t) for (String c : COMPTES) if (compte == null && x.trim().toLowerCase(Locale.FRANCE).startsWith(c.toLowerCase(Locale.FRANCE))) compte = c;
+        if (compte == null) return null;
+        List<Object> out = new ArrayList<>();
+        String date = null;
+        for (int j = 0; j < t.size(); j++) {
+            String s = t.get(j).trim();
+            java.util.regex.Matcher m = DATE_C.matcher(s);
+            if (m.matches() && mois(m.group(2)) > 0) {
+                int mo = mois(m.group(2));
+                int an = m.group(3) != null ? Integer.parseInt(m.group(3).trim()) : (mo > moisCourant ? annee - 1 : annee);
+                date = String.format(Locale.US, "%d-%02d-%02d", an, mo, Integer.parseInt(m.group(1)));
+            } else if (date != null && !amt(s) && j + 1 < t.size() && amt(t.get(j + 1).trim()) && s.length() > 3) {
+                Map<String, Object> e = new LinkedHashMap<>();
+                e.put("d", date);
+                e.put("l", s);
+                e.put("a", r2(num(t.get(j + 1))));
+                out.add(e);
+            }
+        }
+        if (out.isEmpty()) return null;
+        Map<String, Object> o = new LinkedHashMap<>();
+        o.put("compte", compte);
+        o.put("ops", out);
+        return o;
+    }
+
+    /** Écran Budget : catégories (nom, nombre d'opérations, montant), totaux entrées/sorties de l'année. */
+    static Map<String, Object> budget(List<String> t) {
+        if (!(t.contains("SORTIES") && t.contains("ENTRÉES") && t.contains("BALANCE"))) return null;
+        int an = 0;
+        for (String x : t) if (x.matches("^20\\d{2}$")) { an = Integer.parseInt(x); break; }
+        List<Object> cats = new ArrayList<>();
+        Map<String, Object> o = new LinkedHashMap<>();
+        Pattern nb = Pattern.compile("^(\\d+) opérations?$");
+        for (int j = 1; j + 1 < t.size(); j++) {
+            java.util.regex.Matcher m = nb.matcher(t.get(j).trim());
+            if (!m.matches() || !amt(t.get(j + 1).trim())) continue;
+            String n = t.get(j - 1).trim();
+            Map<String, Object> e = new LinkedHashMap<>();
+            e.put("c", Integer.parseInt(m.group(1)));
+            e.put("a", r2(num(t.get(j + 1))));
+            if (n.equals("Entrées") || n.equals("Sorties")) { o.put(n.equals("Entrées") ? "in" : "out", e); continue; }
+            e.put("n", n);
+            cats.add(e);
+        }
+        if (an == 0 || (cats.isEmpty() && !o.containsKey("in"))) return null;
+        o.put("y", an);
+        o.put("cats", cats);
+        return o;
+    }
+
     /** Onglet DÉTAIL de l'assurance-vie ; null si ce n'est pas lui. */
     static Map<String, Object> avDetail(List<String> t) {
         int iC = idx(t, "Votre contrat au");
@@ -154,6 +217,7 @@ final class FortuneoParse {
 
     /** Onglet HISTORIQUE : date, libellé, montant. */
     static List<Object> avHist(List<String> t) {
+        if (!t.contains("Assurance-Vie")) return null;
         List<Object> out = new ArrayList<>();
         int j = 0;
         while (j < t.size()) {
