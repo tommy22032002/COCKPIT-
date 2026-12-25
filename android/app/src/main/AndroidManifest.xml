@@ -223,5 +223,19 @@
                 <data android:scheme="wear" android:host="*" android:pathPrefix="/" />
             </intent-filter>
         </service>
+
+        <!-- lecture des soldes de l'appli Fortuneo (service d'accessibilité, activé à la main par Tom) -->
+        <service
+            android:name=".FortuneoReader"
+            android:exported="false"
+            android:label="@string/fortuneo_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/fortuneo_access" />
+        </service>
     </application>
 </manifest>
