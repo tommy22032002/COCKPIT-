@@ -464,6 +464,15 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public String version() { return BuildConfig.VERSION_NAME; }
 
+        // soldes lus dans l'appli Fortuneo par le service d'accessibilité (vide si rien lu)
+        @JavascriptInterface public String fortuneoLive() {
+            try {
+                java.io.File f = new java.io.File(getFilesDir(), "fortuneo_live.json");
+                if (!f.exists()) return "";
+                return new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8");
+            } catch (Throwable t) { return ""; }
+        }
+
         @JavascriptInterface public void updateWidget(String json) {
             Prefs.setWidgetJson(MainActivity.this, json);
             Widgets.updateAll(MainActivity.this);
