@@ -28,6 +28,12 @@ import java.util.regex.Pattern;
  */
 public class FortuneoReader extends AccessibilityService {
     private static final String PKG = "com.fortuneo.android";
+    /** Appli Caisse d'Épargne (Banxo) : lue par le même service, écrite à part dans ce_live.json. */
+    private static final String PKG_CE = "com.caisseepargne.android.mobilebanking";
+
+    private static boolean suivi(CharSequence p) {
+        return p != null && (PKG.contentEquals(p) || PKG_CE.contentEquals(p));
+    }
     private static final Pattern AMT = Pattern.compile("^-?\\d{1,3}(?:[\\s\\u00a0\\u202f]\\d{3})*,\\d{2}\\s*€$");
     private final Handler h = new Handler(Looper.getMainLooper());
     private final Runnable dump = () -> lire(false);
@@ -72,11 +78,12 @@ public class FortuneoReader extends AccessibilityService {
                             h.removeCallbacks(dump);
                             int r = lire(true);
                             if (r == 0) {
-                                prevenir("Fortuneo introuvable", "Ouvre l'appli Fortuneo puis appuie sur le bouton.");
+                                prevenir("Appli bancaire introuvable", "Ouvre l'appli Fortuneo ou Caisse d'Épargne puis appuie sur le bouton.");
                             } else {
                                 captures++;
                                 String quoi = r == 2 ? "Comptes et soldes" : r == 3 ? "PEA et ses lignes" : r == 4 ? "Assurance-vie : détail"
-                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : r == 8 ? "Budget : catégories" : r == 9 ? "Mouvements du compte" : r == 10 ? "Informations du compte" : "Écran gardé (non reconnu)";
+                                        : r == 5 ? "Assurance-vie : supports" : r == 6 ? "Assurance-vie : historique" : r == 7 ? "Assurance-vie : un support" : r == 8 ? "Budget : catégories" : r == 9 ? "Mouvements du compte" : r == 10 ? "Informations du compte"
+                                        : r == 20 ? "Caisse d'Épargne : comptes et soldes" : r == 21 ? "Caisse d'Épargne : opérations du compte" : r == 22 ? "Caisse d'Épargne : détails du compte" : "Écran gardé (non reconnu)";
                                 prevenir("Capture " + captures + " : " + quoi, "Enregistré. Continue de capturer.");
                             }
                         }
@@ -88,7 +95,7 @@ public class FortuneoReader extends AccessibilityService {
 
     @Override
     public void onAccessibilityEvent(AccessibilityEvent ev) {
-        if (ev == null || ev.getPackageName() == null || !PKG.equals(ev.getPackageName().toString())) return;
+        if (ev == null || !suivi(ev.getPackageName())) return;
         // on attend que l'écran se stabilise (0,8 s sans changement) avant de lire
         h.removeCallbacks(dump);
         h.postDelayed(dump, 800);
@@ -99,13 +106,13 @@ public class FortuneoReader extends AccessibilityService {
     private int lire(boolean manuel) {
         try {
             AccessibilityNodeInfo root = getRootInActiveWindow();
-            if (root == null || root.getPackageName() == null || !PKG.equals(root.getPackageName().toString())) {
-                // la fenêtre active est peut-être le menu du bouton : on cherche la fenêtre Fortuneo parmi toutes
+            if (root == null || !suivi(root.getPackageName())) {
+                // la fenêtre active est peut-être le menu du bouton : on cherche la fenêtre Fortuneo ou Caisse d'Épargne parmi toutes
                 root = null;
                 try {
                     for (android.view.accessibility.AccessibilityWindowInfo w : getWindows()) {
                         AccessibilityNodeInfo r = w.getRoot();
-                        if (r != null && r.getPackageName() != null && PKG.equals(r.getPackageName().toString())) {
+                        if (r != null && suivi(r.getPackageName())) {
                             root = r;
                             break;
                         }
@@ -115,7 +122,7 @@ public class FortuneoReader extends AccessibilityService {
                 }
             }
             if (root == null) {
-                statut("fenêtre Fortuneo introuvable");
+                statut("fenêtre Fortuneo / Caisse d'Épargne introuvable");
                 return 0;
             }
             List<String> txt = new ArrayList<>();
@@ -123,6 +130,7 @@ public class FortuneoReader extends AccessibilityService {
             int[] n = {0};
             walk(root, txt, dep, 0, n);
             if (manuel) journal(txt, dep);
+            if (PKG_CE.contentEquals(root.getPackageName())) return lireCe(txt);
             int det = detail(txt);
             if (det != 0) return det;
             JSONArray acc = extraire(txt, dep);
@@ -149,8 +157,16 @@ public class FortuneoReader extends AccessibilityService {
     }
 
     private JSONObject charger() {
+        return charger("fortuneo_live");
+    }
+
+    private void ecrire(JSONObject o) throws Exception {
+        ecrire(o, "fortuneo_live");
+    }
+
+    private JSONObject charger(String nom) {
         try {
-            File f = new File(getFilesDir(), "fortuneo_live.json");
+            File f = new File(getFilesDir(), nom + ".json");
             if (f.exists()) return new JSONObject(new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8"));
         } catch (Throwable t) {
             // fichier illisible : on repart d'un fichier neuf
@@ -158,12 +174,98 @@ public class FortuneoReader extends AccessibilityService {
         return new JSONObject();
     }
 
-    private void ecrire(JSONObject o) throws Exception {
-        File tmp = new File(getFilesDir(), "fortuneo_live.tmp");
+    private void ecrire(JSONObject o, String nom) throws Exception {
+        File tmp = new File(getFilesDir(), nom + ".tmp");
         try (FileOutputStream fo = new FileOutputStream(tmp)) {
             fo.write(o.toString().getBytes("UTF-8"));
         }
-        tmp.renameTo(new File(getFilesDir(), "fortuneo_live.json"));
+        tmp.renameTo(new File(getFilesDir(), nom + ".json"));
+    }
+
+    /** Écrans Caisse d'Épargne : 20 = liste des comptes, 21 = un compte (solde, opérations), 22 = ses détails ; 1 = non reconnu. */
+    private synchronized int lireCe(List<String> txt) throws Exception {
+        java.util.Map<String, Object> c = CaisseParse.compte(txt);
+        if (c != null) {
+            JSONObject o = charger("ce_live");
+            JSONObject all = o.optJSONObject("cpt");
+            if (all == null) all = new JSONObject();
+            String nom = String.valueOf(c.get("n"));
+            JSONObject x = all.optJSONObject(nom);
+            if (x == null) x = new JSONObject();
+            x.put("v", c.get("v"));
+            x.put("at", maintenant());
+            if (c.containsKey("asOf")) x.put("asOf", c.get("asOf"));
+            if (c.containsKey("avenir")) x.put("avenir", c.get("avenir"));
+            if (c.containsKey("det")) {
+                JSONObject d = x.optJSONObject("det");
+                if (d == null) d = new JSONObject();
+                for (java.util.Map.Entry<?, ?> e : ((java.util.Map<?, ?>) c.get("det")).entrySet()) d.put(String.valueOf(e.getKey()), e.getValue());
+                x.put("det", d);
+            }
+            if (c.containsKey("up")) x.put("up", new JSONArray((List<?>) c.get("up")));
+            if (c.containsKey("ops")) x.put("ops", fusion(x.optJSONArray("ops"), (List<?>) c.get("ops")));
+            all.put(nom, x);
+            o.put("cpt", all);
+            o.put("at", maintenant());
+            ecrire(o, "ce_live");
+            statut("ok : Caisse d'Épargne " + nom);
+            return c.containsKey("det") && !c.containsKey("ops") ? 22 : 21;
+        }
+        List<java.util.Map<String, Object>> l = CaisseParse.comptes(txt);
+        if (l != null) {
+            JSONObject o = charger("ce_live");
+            JSONObject acc = o.optJSONObject("acc");
+            if (acc == null) acc = new JSONObject();
+            for (java.util.Map<String, Object> a : l) {
+                JSONObject n = new JSONObject(a);
+                n.put("at", maintenant());
+                acc.put(String.valueOf(a.get("n")), n);
+            }
+            o.put("acc", acc);
+            o.put("at", maintenant());
+            ecrire(o, "ce_live");
+            statut("ok : Caisse d'Épargne " + l.size() + " comptes");
+            return 20;
+        }
+        statut("Caisse d'Épargne : écran non reconnu (" + txt.size() + " textes)");
+        return 1;
+    }
+
+    /** Ajoute les opérations lues sans doublon ; une opération carte « en cours » est remplacée quand elle passe (même montant, 5 jours). */
+    private static JSONArray fusion(JSONArray old, List<?> neuves) throws Exception {
+        List<JSONObject> L = new ArrayList<>();
+        if (old != null) for (int i = 0; i < old.length(); i++) L.add(old.getJSONObject(i));
+        for (Object e : neuves) {
+            JSONObject n = new JSONObject((java.util.Map<?, ?>) e);
+            boolean deja = false;
+            for (int i = 0; i < L.size(); i++) {
+                JSONObject x = L.get(i);
+                boolean meme = x.optDouble("a") == n.optDouble("a");
+                if (meme && x.optString("d").equals(n.optString("d")) && x.optString("l").equals(n.optString("l"))) {
+                    if (x.optBoolean("p") && !n.optBoolean("p")) L.set(i, n);
+                    deja = true;
+                    break;
+                }
+                if (meme && x.optBoolean("p") && !n.optBoolean("p") && Math.abs(jour(x.optString("d")) - jour(n.optString("d"))) <= 5) {
+                    L.set(i, n);
+                    deja = true;
+                    break;
+                }
+            }
+            if (!deja) L.add(n);
+        }
+        L.sort((a, b) -> b.optString("d").compareTo(a.optString("d")));
+        JSONArray out = new JSONArray();
+        for (int i = 0; i < Math.min(L.size(), 400); i++) out.put(L.get(i));
+        return out;
+    }
+
+    private static long jour(String iso) {
+        try {
+            return java.time.LocalDate.parse(iso).toEpochDay();
+        } catch (Throwable t) {
+            return 0;
+        }
     }
 
     /** Écrans détaillés : 3 = PEA, 4 = assurance-vie (détail), 5 = supports, 6 = historique ; 0 = pas reconnu. */
