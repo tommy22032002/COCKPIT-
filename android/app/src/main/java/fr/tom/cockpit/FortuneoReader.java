@@ -129,8 +129,13 @@ public class FortuneoReader extends AccessibilityService {
             List<Integer> dep = new ArrayList<>();
             int[] n = {0};
             walk(root, txt, dep, 0, n);
+            appli = PKG_CE.contentEquals(root.getPackageName()) ? "Caisse d'Épargne" : "Fortuneo";
             if (manuel) journal(txt, dep);
-            if (PKG_CE.contentEquals(root.getPackageName())) return lireCe(txt);
+            if (PKG_CE.contentEquals(root.getPackageName())) {
+                List<String> dec = new ArrayList<>();
+                for (String x : txt) for (String y : x.split("\\n|, (?=\\S)")) if (!y.trim().isEmpty()) dec.add(y.trim());
+                return lireCe(dec);
+            }
             int det = detail(txt);
             if (det != 0) return det;
             JSONArray acc = extraire(txt, dep);
@@ -227,7 +232,13 @@ public class FortuneoReader extends AccessibilityService {
             statut("ok : Caisse d'Épargne " + l.size() + " comptes");
             return 20;
         }
-        statut("Caisse d'Épargne : écran non reconnu (" + txt.size() + " textes)");
+        StringBuilder deb = new StringBuilder();
+        for (int i = 0; i < txt.size() && deb.length() < 220; i++) {
+            String x = txt.get(i).replaceAll("[0-9]", "#");
+            if (x.length() > 40) x = x.substring(0, 40) + "…";
+            deb.append(i == 0 ? "" : " | ").append(x);
+        }
+        statut("Caisse d'Épargne : écran non reconnu (" + txt.size() + " textes) · " + deb);
         return 1;
     }
 
@@ -384,6 +395,8 @@ public class FortuneoReader extends AccessibilityService {
     private String derniereSignature = "";
 
     /** Journal des écrans Fortuneo lus (texte seulement, longs numéros masqués), pour apprendre à lire PEA, actions, assurance-vie. */
+    private String appli = "";
+
     private void journal(List<String> txt, List<Integer> dep) {
         try {
             StringBuilder sb = new StringBuilder();
@@ -399,7 +412,7 @@ public class FortuneoReader extends AccessibilityService {
             File f = new File(dir, "fortuneo_ecrans.txt");
             if (f.length() > 400000) f.delete();
             try (FileOutputStream fo = new FileOutputStream(f, true)) {
-                fo.write(("=== " + new java.util.Date() + " · " + txt.size() + " textes\n" + sb).getBytes("UTF-8"));
+                fo.write(("=== " + new java.util.Date() + " · " + txt.size() + " textes · " + appli + "\n" + sb).getBytes("UTF-8"));
             }
         } catch (Throwable t) {
             // ignoré
@@ -460,6 +473,8 @@ public class FortuneoReader extends AccessibilityService {
         if (node == null || depth > 40 || n[0] > 800) return;
         n[0]++;
         CharSequence t = node.getText();
+        if ((t == null || t.length() == 0) && node.getContentDescription() != null && node.getPackageName() != null
+                && PKG_CE.contentEquals(node.getPackageName())) t = node.getContentDescription();
         if (t != null && t.length() > 0) {
             txt.add(t.toString());
             dep.add(depth);
