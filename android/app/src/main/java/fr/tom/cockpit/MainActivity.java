@@ -473,6 +473,33 @@ public class MainActivity extends Activity {
             } catch (Throwable t) { return ""; }
         }
 
+        // état du lecteur bancaire (service activé ?, dernier résultat) : jamais de montant
+        @JavascriptInterface public String lecteurStatut() {
+            try {
+                org.json.JSONObject o = new org.json.JSONObject();
+                String en = android.provider.Settings.Secure.getString(getContentResolver(), android.provider.Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
+                o.put("actif", en != null && en.contains(FortuneoReader.class.getName()));
+                java.io.File dir = getExternalFilesDir(null);
+                if (dir == null) dir = getFilesDir();
+                java.io.File f = new java.io.File(dir, "fortuneo_statut.txt");
+                o.put("statut", f.exists() ? new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8").trim() : "");
+                o.put("version", BuildConfig.VERSION_NAME);
+                return o.toString();
+            } catch (Throwable t) { return ""; }
+        }
+
+        // derniers écrans gardés avec le bouton « C » (textes, longs numéros masqués) : pour que Tom puisse les copier à Jarvis
+        @JavascriptInterface public String lecteurJournal() {
+            try {
+                java.io.File dir = getExternalFilesDir(null);
+                if (dir == null) dir = getFilesDir();
+                java.io.File f = new java.io.File(dir, "fortuneo_ecrans.txt");
+                if (!f.exists()) return "";
+                String s = new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8");
+                return s.length() > 12000 ? s.substring(s.length() - 12000) : s;
+            } catch (Throwable t) { return ""; }
+        }
+
         // comptes et opérations lus dans l'appli Caisse d'Épargne par le même service (vide si rien lu)
         @JavascriptInterface public String ceLive() {
             try {
