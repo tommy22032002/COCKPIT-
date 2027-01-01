@@ -473,6 +473,15 @@ public class MainActivity extends Activity {
             } catch (Throwable t) { return ""; }
         }
 
+        // comptes et opérations lus dans l'appli Caisse d'Épargne par le même service (vide si rien lu)
+        @JavascriptInterface public String ceLive() {
+            try {
+                java.io.File f = new java.io.File(getFilesDir(), "ce_live.json");
+                if (!f.exists()) return "";
+                return new String(java.nio.file.Files.readAllBytes(f.toPath()), "UTF-8");
+            } catch (Throwable t) { return ""; }
+        }
+
         @JavascriptInterface public void updateWidget(String json) {
             Prefs.setWidgetJson(MainActivity.this, json);
             Widgets.updateAll(MainActivity.this);

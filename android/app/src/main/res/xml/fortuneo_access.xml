@@ -5,5 +5,5 @@
     android:accessibilityFlags="flagIncludeNotImportantViews|flagRequestAccessibilityButton|flagRetrieveInteractiveWindows"
     android:canRetrieveWindowContent="true"
     android:notificationTimeout="300"
-    android:packageNames="com.fortuneo.android"
+    android:packageNames="com.fortuneo.android,com.caisseepargne.android.mobilebanking"
     android:description="@string/fortuneo_desc" />
