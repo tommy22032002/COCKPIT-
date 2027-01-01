@@ -41,12 +41,15 @@ public class FortuneoReader extends AccessibilityService {
 
     /** Petite notification discrète (remplacée à chaque capture, disparaît toute seule) ; à défaut, un message. */
     private void prevenir(String titre, String texte) {
+        // message bien visible à l'écran (la notification discrète passe souvent inaperçue)
+        try {
+            android.widget.Toast.makeText(this, "Capital · " + titre, android.widget.Toast.LENGTH_LONG).show();
+        } catch (Throwable t) {
+            // ignoré
+        }
         try {
             android.app.NotificationManager nm = (android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE);
-            if (nm == null || !nm.areNotificationsEnabled()) {
-                android.widget.Toast.makeText(this, titre, android.widget.Toast.LENGTH_SHORT).show();
-                return;
-            }
+            if (nm == null || !nm.areNotificationsEnabled()) return;
             nm.createNotificationChannel(new android.app.NotificationChannel("fortuneo_capture", "Capture Fortuneo",
                     android.app.NotificationManager.IMPORTANCE_LOW));
             android.app.Notification n = new android.app.Notification.Builder(this, "fortuneo_capture")
